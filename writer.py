@@ -40,7 +40,7 @@ Give 6 very different ideas (nature, city life, body, animals, technology, sky, 
         if made>=want: break
         print('IDEA',it.get('idea')); errs=''
         try:
-            for tr in range(3):
+            for tr in range(4):
                 E=ask(f'''Write one episode about: {it['idea']} Twist: {it['shape']}
 Simple spoken Pakistani Urdu, short strong sentences like a film narrator, Urdu script, numbers as Urdu words, no English letters. 16-19 scenes, 8-15 words per scene, 190-240 words in total.
 Scene 1 = shocking hook question. Then the change grows step by step, every scene a NEW concrete consequence that surprises (never general talk). Around two thirds in people adapt, then a turn that nobody expected, one quiet strong thought, and the last scene is a question to the viewer.
@@ -53,10 +53,18 @@ Example of the format and quality (never copy its sentences): {ex}
 {errs}
 Return one JSON object with title, caption, hashtags, scenes.''',.8)
                 r=check(E)
+                if r: errs='Your last try: '+json.dumps(E,ensure_ascii=False)+' Keep what is good, fix these problems: '+'; '.join(r); print(tr,r); continue
+                V=ask(f'''You are a strict Urdu editor and science checker for a short "what if" film. Correct the script yourself: for every sentence that is scientifically false, unnatural Urdu, or does not match its picture, give a corrected version of the same length and tone (Urdu script, no digits, no English letters). Leave good sentences alone.
+JSON {{"hook":1-10,"urdu":1-10,"surprise":1-10,"broken":true only if the whole idea makes no sense,"fixes":[{{"scene":1,"ur":"corrected sentence","prompt":"corrected picture, or empty if the picture is fine","why":"short"}}]}}
+SCRIPT: {json.dumps({"title":E["title"],"scenes":[{"scene":i+1,**x} for i,x in enumerate(E["scenes"])]},ensure_ascii=False)}''',0)
+                fx=V.get('fixes') or []; print('score',V['hook'],V['urdu'],V['surprise'],'fixes',len(fx))
+                if V.get('broken') or min(V['hook'],V['urdu'],V['surprise'])<7 or len(fx)>8: errs=f"Your last try was scored {json.dumps(V,ensure_ascii=False)}. Write a better one."; continue
+                for x in fx:
+                    q=E['scenes'][int(x['scene'])-1]
+                    if x.get('ur'): q['ur']=x['ur']
+                    if len(x.get('prompt') or '')>=40: q['prompt']=x['prompt']
+                r=check(E)
                 if r: errs='Fix these problems of your last try: '+'; '.join(r); print(tr,errs); continue
-                V=ask(f'''You are a strict Urdu editor and science checker for a short video. JSON {{"hook":1-10,"urdu":1-10,"surprise":1-10,"wrong":["sentences that are scientifically false, unnatural Urdu, or do not match their picture"]}}
-SCRIPT: {json.dumps(E,ensure_ascii=False)}''',0)
-                if min(V['hook'],V['urdu'],V['surprise'])<7 or len(V['wrong'])>1: errs=f"Your last try was scored {json.dumps(V,ensure_ascii=False)}. Write a better one."; print(tr,errs); continue
                 n=1+max(int(os.path.basename(f)[:3]) for f in glob.glob('episodes/*.json')); E={'id':f"{n:03d}-"+re.sub('[^a-z0-9]+','-',it['slug'].lower()).strip('-')[:30],**{k:E[k] for k in('title','caption','hashtags','scenes')},'by':'gemini'}
                 json.dump(E,open(f"episodes/{E['id']}.json",'w',encoding='utf-8'),ensure_ascii=False,indent=0); made+=1; print('NEW',E['id'],E['title']); break
         except (KeyError,TypeError,AttributeError,ValueError,OSError) as x: print('idea failed',repr(x))
