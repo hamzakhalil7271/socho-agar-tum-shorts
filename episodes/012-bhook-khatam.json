@@ -1,0 +1,156 @@
+{
+"id": "012-bhook-khatam",
+"title": "Agar Pet Ki Bhook Ek Saal Ke Liye Gayab Ho Jaye? 🍽️",
+"caption": "Socho insaan khana khana hi bhool jaye. Kya apas ka milna jhulta bhi khatam ho jayega?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#khana",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "ہم اپنی زندگی کے بارہ ہزار گھنٹے صرف کھانا پکانے اور کھانے میں گزارتے ہیں۔",
+"prompt": "a close up of a Pakistani woman standing in a home kitchen looking at a gas stove with a calm face",
+"fx": [
+"light"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن کسی نے ناشتہ نہیں بنایا، کیونکہ کسی کو بھوک ہی نہیں لگی۔",
+"prompt": "a wide shot of a Karachi kitchen with an empty dining table, morning sunlight coming through the window",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "گلی کے نکڑ پر چائے کا ہوٹل آج بالکل خالی پڑا ہے۔",
+"prompt": "a small empty roadside tea stall with steel kettles on a cold stove, early morning light",
+"fx": [
+"light"
+]
+},
+{
+"when": "Hafta 2",
+"ur": "دوسرے ہفتے شہر کے تمام تندور اور ہوٹل مکمل طور پر بند ہو گئے۔",
+"prompt": "a closed roadside naan shop in Lahore with a rusty iron shutter down, dusty empty street, daytime",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "کوئی گاہک نہ آنے کی وجہ سے تندورچی نے ہمیشہ کے لیے دکان بند کر دی۔",
+"prompt": "a sad Pakistani baker sitting on a wooden stool outside his closed shop looking at the empty dusty street",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "پہلے مہینے سبزی منڈیوں میں لاکھوں ٹن سبزیاں بغیر بکے سڑ کر ضائع ہو گئیں۔",
+"prompt": "an abandoned wholesale vegetable market piled with rotting tomatoes and onions, stray dogs walking, harsh sunlight",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "سڑکوں پر ریکشے والے جن کا سارا دن کا روزگار ہوٹلوں سے جڑا تھا، اب بے روزگار ہیں۔",
+"prompt": "a delivery rickshaw parked silently near a closed commercial market, driver resting his head on the steering wheel",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "تیسرے مہینے کسانوں نے فصلیں کاٹنا چھوڑ دیں، کوئی خریدار ہی نہیں تھا۔",
+"prompt": "a vast green wheat field in Punjab with no workers, tall wheat stalks swaying in the wind under a blue sky",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "گوداموں میں پڑا غلہ دیمک کا شکار ہو رہا ہے اور کوئی پوچھنے والا نہیں۔",
+"prompt": "piles of jute sacks in a dark dim warehouse with dust particles floating in a single beam of light",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "چھٹے مہینے تک بڑے بڑے فوڈ چین اور ریسٹورنٹ دیوالیہ ہو گئے۔",
+"prompt": "a dark empty fast food restaurant in Islamabad with chairs turned upside down on tables, gloomy light",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "سپر مارکیٹوں کے کھانے کے تمام کوریڈور اب اندھیرے اور ویران پڑے ہیں۔",
+"prompt": "a long empty supermarket aisle with stacked boxes of processed food covered in a thin layer of dust",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 9",
+"ur": "نویں مہینے تک دنیا کی آدھی خوراک کی صنعت ہمیشہ کے لیے ختم ہو گئی۔",
+"prompt": "a massive closed flour mill with rusty silos standing against an empty grey sky, wide angle shot",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "کارخانوں کی چمنیاں بجھ چکی ہیں اور ہزاروں مزدور گھروں میں بیٹھ گئے ہیں۔",
+"prompt": "tall brick factory chimneys with no smoke coming out, standing silent under an overcast afternoon sky",
+"fx": [
+"wind"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد، لوگوں نے محسوس کیا کہ اصل نقصان بھوک کا نہیں تھا۔",
+"prompt": "a group of Pakistani friends sitting quietly on plastic chairs in a courtyard, looking at the ground, evening light",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "کھانا صرف پیٹ کی ضرورت نہیں، بلکہ لوگوں کو آپس میں جوڑنے والی ڈور تھی۔",
+"prompt": "an empty wooden tea table in a traditional Lahore courtyard with two cups untouched, warm sunset light",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "اب دسترخوان سونا پڑا ہے، اور دوستوں میں محفلیں بھی ختم ہو چکی ہیں۔",
+"prompt": "an overhead shot of a large empty round cloth spread on the floor with nothing on it, dim indoor light",
+"fx": [
+"beat"
+]
+},
+{
+"when": "",
+"ur": "کیا تم نے کبھی سوچا تھا کہ زندگی کا سب سے بڑا رشتہ کھانے سے جڑا تھا؟",
+"prompt": "a middle aged Pakistani man sitting alone on a wooden bench outside a house looking thoughtfully at the camera",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
