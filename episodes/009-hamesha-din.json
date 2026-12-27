@@ -1,0 +1,138 @@
+{
+"id": "009-hamesha-din",
+"title": "Agar Suraj Kabhi Na Doobe Aur Din Ho? ☀️",
+"caption": "Socho agar ek saal tak lagataar roshni rahe. Zindagi kaise badlegi?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#roshni",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر سورج کبھی غروب نہ ہو، اور تین سو پینسٹھ دن مسلسل دھوپ رہے، تو کیا ہو گا؟",
+"prompt": "wide shot of Lahore city street under harsh blinding white noon sunlight with no shadows, empty of traffic",
+"fx": [
+"light"
+]
+},
+{
+"when": "Din Das",
+"ur": "دس دن بعد، گرمی سے زمین تپ جاتی ہے اور پودے مرجھانے لگتے ہیں۔",
+"prompt": "close up of cracked dry mud in a park with dead yellow grass blades under intense overhead sun",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "گھروں کے شیشے سورج کی شدت سے چٹخ کر ٹوٹنے لگتے ہیں۔",
+"prompt": "medium shot of a cracked glass window on a concrete house facade reflecting a glaring bright sun",
+"fx": [
+"shake"
+]
+},
+{
+"when": "Mahina Ek",
+"ur": "پہلے مہینے میں، لوگوں کو لگاتار روشنی کی وجہ سے نیند آنا بند ہو جاتی ہے۔",
+"prompt": "medium shot of a Pakistani man sitting on a bed in a room with heavy closed curtains, rubbing his tired eyes",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "شہر کے نیچے بیسمنٹ اور کھدائی کر کے سرنگیں بنائی جاتی ہیں۔",
+"prompt": "wide shot of workers digging a deep underground concrete tunnel with bright white work lamps",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina Teen",
+"ur": "تین مہینے گزرنے پر، زمین کے اندر دو کلومیٹر نیچے کالونی آباد کی جاتی ہے۔",
+"prompt": "wide angle view of an underground city square with neon signs glowing and people walking around",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "اوپر سنسان شہر میں اب صرف تپتی ہوئی گلیوں کا سناٹا ہوتا ہے۔",
+"prompt": "high angle shot of an empty asphalt street glowing brightly under the perpetual sun with no shadows",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina Chhe",
+"ur": "چھ مہینے بعد، زیر زمین بازاروں میں سونے کے لئے تین الگ شفٹیں بن جاتی ہیں۔",
+"prompt": "crowded underground market street with neon blue and pink lights where people are buying vegetables",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "ہر شخص کو باری باری اندھیرے کمرے میں سونے کے لئے چار گھنٹے ملتے ہیں۔",
+"prompt": "interior of a tiny dark underground sleeping pod lit by a faint blue digital clock on the wall",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina Nau",
+"ur": "نو مہینے بیتنے پر، زمین پر پانی کے ذخیرے سوکھ کر بھاپ بن جاتے ہیں۔",
+"prompt": "wide drone shot of a completely dry empty riverbed with white salt crust under a fierce white sun",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "پرندے اڑنا چھوڑ دیتے ہیں اور صرف سرنگوں کی چھتوں پر پناہ لیتے ہیں۔",
+"prompt": "close up of a tired pigeon sitting on a dark concrete pipe inside a dimly lit subway entrance",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Ek Saal",
+"ur": "پورے ایک سال بعد، سطح زمین پر کوئی بھی جاندار باقی نہیں رہتا۔",
+"prompt": "wide panoramic shot of a barren desert landscape with white bleached earth under a giant motionless sun",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "باہر صرف دھوپ کی روشنی اور سفید پتھروں کا ایک سمندر رہ جاتا ہے۔",
+"prompt": "extreme wide shot of flat white rocky hills glaring brightly with no trees or green patches anywhere",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "صرف زمین کے پیٹ میں، نیلے نیون بلبوں کے نیچے زندگی سانس لیتی ہے۔",
+"prompt": "medium shot of a young Pakistani child smiling brightly inside an underground room illuminated by soft blue lights",
+"fx": [
+"ember"
+]
+},
+{
+"when": "",
+"ur": "کیا تم ہمیشہ دن کی روشنی میں زندہ رہنا پسند کرو گے؟",
+"prompt": "close up of a person looking up through a glass ceiling at a blazing white sky with no stars",
+"fx": [
+"light"
+]
+}
+],
+"by": "gemini"
+}

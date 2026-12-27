@@ -1,0 +1,159 @@
+{
+"id": "008-doodh-khatam",
+"title": "Agar Gaye Ka Doodh Ek Saal Ke Liye Khatam Ho Jaye? ☕",
+"caption": "Duniya bhar ki gayon ne achanak doodh dena band kar diya. Kya aap beghair doodh ki chai pee sakte hain?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#chai",
+"#pakistan",
+"#urdu"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر کل صبح دنیا کی تمام گائے اور بھینسیں دودھ دینا بند کر دیں؟",
+"prompt": "extreme close-up of an ornate Pakistani ceramic teacup on a rustic table, tea pouring in slow motion under dramatic morning sunlight",
+"fx": [
+"flash",
+"wind"
+]
+},
+{
+"when": "Din 1",
+"ur": "لاہور اور کراچی کے چائے کے ڈھابوں پر خالی پتیلے کھڑکنے لگتے ہیں۔",
+"prompt": "a roadside Pakistani chai stall in a busy street, an empty large aluminum milk pot overturned on the wooden counter, confused customers gathered",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "حلوائیوں کی دکانوں پر کڑاہیاں ٹھنڈی پڑ گئیں اور مٹھائی کا نام مٹ گیا۔",
+"prompt": "traditional sweet shop in Lahore with giant unlit iron woks completely dry and empty, dull morning light",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Din 4",
+"ur": "دودھ کے بغیر صبح کا ناشتہ ادھورا ہوا، تو شہروں میں جھگڑے پھوٹ پڑے۔",
+"prompt": "crowded bazaar alley with agitated men arguing around a breakfast cart serving dry flatbread, hazy morning atmosphere",
+"fx": [
+"boom",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "لوگ کالی چائے پینے کی کوشش کرتے ہیں، مگر دل نہیں مانتا۔",
+"prompt": "medium shot of a Pakistani man at a wooden table looking disappointed at a transparent glass filled with thin dark black tea",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Hafta 2",
+"ur": "پھر چند دکانداروں نے خربوزے کے بیج اور بادام پیس کر رس نکالا۔",
+"prompt": "hands of an artisan using a heavy stone mortar and pestle to grind melon seeds and almonds into a creamy white liquid in a rustic kitchen",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "تل اور بادام کو پانی میں پیس کر گاڑھا سفید دودھ بنایا گیا۔",
+"prompt": "close-up of a bubbling pot of thick white sesame seed extract boiling over an open blue gas flame in a small stall",
+"fx": [
+"fire"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "گلی کوچوں میں بیجوں سے بنی چائے کی نئی خوشبو پھیلنے لگی۔",
+"prompt": "vibrant morning street stall with steam billowing from a bronze kettle, vendor pouring creamy seed milk tea into clay cups for a line of people",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "دیسی گھی کی جگہ کدو اور سورج مکھی کے نچوڑ نے لے لی۔",
+"prompt": "crispy layered parathas frying on a large black iron tawa with golden seed oil glistening, warm morning outdoor lighting",
+"fx": [
+"ember"
+]
+},
+{
+"when": "Mahina 4",
+"ur": "کسانوں نے چارے کے بجائے تل اور سورج مکھی کی فصلیں اگانا شروع کر دیں۔",
+"prompt": "wide landscape of rural Punjab farmland bursting with blooming yellow sunflowers and sesame fields under a golden sun",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "بڑی بڑی ڈیری فارمز پر گائیں بغیر بوجھ کے ہری گھاس چرنے لگیں۔",
+"prompt": "a group of healthy Sahiwal cows peacefully grazing in an overgrown green meadow with wildflowers, soft evening sun, wide shot",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 8",
+"ur": "اب ہر گھر میں ناشتے کے وقت سفید بیج پیسنے کی آوازیں آتی ہیں۔",
+"prompt": "interior of a modest Pakistani family kitchen, a woman grinding white pumpkin seeds in a stone mill, morning light streaming through window",
+"fx": [
+"boom",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "لوگوں کے ہاضمے ہلکے ہو گئے اور پرانی چربی گھلنے لگی۔",
+"prompt": "a smiling man jogging along an urban park track in Islamabad during crisp morning mist, feeling light and energetic",
+"fx": [
+"light"
+]
+},
+{
+"when": "1 Saal",
+"ur": "پورے ایک سال بعد، گائیوں نے اچانک دوبارہ دودھ دینا شروع کر دیا۔",
+"prompt": "dairy farm shed where fresh white milk is streaming into an aluminum pail from a cow udder, farm worker looking surprised",
+"fx": [
+"boom",
+"water"
+]
+},
+{
+"when": "",
+"ur": "مگر حیرت انگیز طور پر، لوگوں کو اصلی دودھ اب حد سے زیادہ بھاری لگا۔",
+"prompt": "a customer at a street chai dhaba taking a sip of cow milk tea and grimacing with a wrinkled nose, pushing the cup away",
+"fx": [
+"beat"
+]
+},
+{
+"when": "",
+"ur": "روایتیں ہمیشہ کے لیے بدل گئیں، اب بیجوں والا ناشتہ ہی پہچان بن گیا۔",
+"prompt": "a breakfast table spread with flaky parathas, bowls of melon seed butter, and clay cups of nutty seed chai, serene golden hour light",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "کیا تم دودھ کے بغیر اپنی صبح کی چائے کا تصور کر سکتے ہو؟",
+"prompt": "close-up of a steaming clay cup of milk tea sitting alone on a wooden bench overlooking a misty Pakistani street at dawn",
+"fx": [
+"wind"
+]
+}
+],
+"by": "gemini"
+}
