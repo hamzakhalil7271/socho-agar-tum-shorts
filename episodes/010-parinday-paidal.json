@@ -1,0 +1,158 @@
+{
+"id": "010-parinday-paidal",
+"title": "Agar Tamam Parinday Udaan Bhool Jayein? 🐦",
+"caption": "Socho agar parinday sirf zameen par chalne lagein. Kya zindgi badal jayegi?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#birds",
+"#nature",
+"#urdu"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر دنیا کے تمام پرندے اچانک اڑنا چھوڑ دیں اور زمین پر چلنے لگیں؟",
+"prompt": "a cinematic wide shot of a flock of pigeons standing quietly on a dusty street in Lahore looking directly at the camera, golden sunset light",
+"fx": [
+"flash",
+"beat"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن کبوتر، چڑیاں اور کوے درختوں سے اتر کر سڑکوں پر پیدل چلنے لگے۔",
+"prompt": "low angle shot of hundreds of pigeons and sparrows walking in line across a busy Pakistani asphalt street, trees in background",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "بلیوں اور کتوں کے لیے زمین پر آسان شکار کا بڑا موقع بن گیا۔",
+"prompt": "a street cat sitting on a sidewalk watching a group of sparrows walking nearby on dusty ground, natural sunlight",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "پہلے ہفتے سڑکوں پر لاکھوں پرندوں کی وجہ سے گاڑیاں اور بسیں رک گئیں۔",
+"prompt": "a long line of stopped yellow buses and rickshaws on a city road as thousands of birds walk across the street, daytime",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "بجلی کی تاریں خالی ہو گئیں اور پرندوں کے کرنٹ لگنے کے حادثات ختم ہو گئے۔",
+"prompt": "empty electric wires hanging high above a blue sky, clear of any birds, macro view from below",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "پہلے مہینے شہروں میں پرندوں کے لیے سڑک پر الگ پیدل راستے بنائے گئے۔",
+"prompt": "a newly painted green walking path on the side of a city road dedicated for small walking birds, a yellow taxi driving beside it",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "لوگ اپنے گھروں کے باہر پرندوں کے لیے پانی اور دانہ زمین پر رکھنے لگے۔",
+"prompt": "a Pakistani man placing clay water bowls on a sunlit brick sidewalk where sparrows are walking calmly",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "تیسرے مہینے درختوں کی بلندی پر کیڑے مکوڑے حد سے زیادہ بڑھ گئے۔",
+"prompt": "close up shot of a tall banyan tree canopy swarming with thousands of small green caterpillars eating leaves, bright sunlight",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "درختوں کے پتے کیڑے کھا گئے اور سبزہ تیزی سے ختم ہونے لگا۔",
+"prompt": "a wide view of a city park where big trees have lost all their green leaves due to insects, autumn lighting",
+"fx": [
+"ember"
+]
+},
+{
+"when": "",
+"ur": "کسان پریشان ہو گئے کیونکہ فصلوں کے اوپری حصے کیڑوں نے تباہ کر دیے۔",
+"prompt": "a worried Pakistani farmer standing in a green wheat field pointing at insect-damaged crops, warm afternoon light",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "چھٹے مہینے پرندے زمین پر زیادہ وقت گزارنے کی وجہ سے تیز بھاگنے کے عادی ہو گئے۔",
+"prompt": "extreme close up of a pigeon walking, showing strong thick scaly legs and sturdy feet on ground, detailed texture",
+"fx": [
+"boom",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "پرندوں نے درختوں کے بجائے جھاڑیوں اور گلیوں میں گھونسلے بنا لیے۔",
+"prompt": "a small bird building a cozy nest inside low bushes near a wooden fence on the ground, soft morning light",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "چھوٹے پرندے اب زمین کی زندگی کے ساتھ پوری طرح توازن قائم کرنے لگے۔",
+"prompt": "a sparrow with shortened dense feathers running fast across a dry dirt path, motion blur on legs",
+"fx": [
+"wind"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد انسانوں نے آسمان کو بالکل خاموش اور خالی پایا۔",
+"prompt": "a young Pakistani woman standing on a rooftop looking up at a completely empty blue sky with no flying birds, peaceful atmosphere",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "آسمان کی خوبصورتی اب زمین پر چہل قدمی کرتی ہوئی نظر آتی تھی۔",
+"prompt": "a beautiful bird walking gracefully across a quiet paved alleyway in an old historic city, golden evening light",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "اگرچہ وہ اڑنے کی صلاحیت رکھتے تھے، پھر بھی انہوں نے زمین پر رہنا پسند کیا۔",
+"prompt": "a flock of healthy ground-adapted birds resting under a shaded tree on green grass, refusing to take flight",
+"fx": [
+"beat"
+]
+},
+{
+"when": "",
+"ur": "سچ بتائیں، اگر پرندے اڑنا بھول جائیں تو کیا آسمان اداس نہیں لگے گا؟",
+"prompt": "a Pakistani boy sitting on a rooftop wall looking up into the vast silent evening sky, contemplative dramatic lighting",
+"fx": [
+"wind"
+]
+}
+],
+"by": "gemini"
+}
