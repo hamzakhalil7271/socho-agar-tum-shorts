@@ -1,0 +1,6 @@
+w/
+models/
+sd-cli
+__pycache__/
+*.mp4
+*-cover.jpg

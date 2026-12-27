@@ -1,0 +1,153 @@
+{
+"id": "004-internet-band",
+"title": "Agar Internet Hamesha Ke Liye Band Ho Jaye? 📵",
+"caption": "Socho kal subah internet na ho, aur kabhi wapas na aaye. Tumhara kya hoga?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#internet",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر ابھی اسی وقت انٹرنیٹ ہمیشہ کے لیے بند ہو جائے؟",
+"prompt": "a giant glowing server hall where thousands of blue lights are switching off row by row, one engineer standing in shock",
+"fx": [
+"flash",
+"boom"
+]
+},
+{
+"when": "Ghanta 1",
+"ur": "پہلے گھنٹے میں ہر کوئی اپنا وائی فائی دوبارہ چلا رہا ہے۔",
+"prompt": "a confused Pakistani teenager holding a home wifi router with wires in a living room, his family standing behind him with phones",
+"fx": [
+"boom",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "جہاز ہوا میں ہیں، اور ایئرپورٹ کے کمپیوٹر خاموش ہو گئے۔",
+"prompt": "crowded airport hall with black empty information screens, hundreds of worried travellers with luggage, view from above",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن آن لائن پیسہ رک گیا، صرف نوٹ چلتے ہیں۔",
+"prompt": "a shopkeeper in a small grocery shop shaking his head at a customer holding out a phone, a hand holding old paper money beside them",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "سمندر کی تہہ میں بچھی ہزاروں میل لمبی تاریں، اب بےکار پڑی ہیں۔",
+"prompt": "a thick black cable lying on the dark ocean floor going into the distance, deep blue light, a curious octopus on it",
+"fx": [
+"water"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "لاکھوں لوگ جو گھر سے کام کرتے تھے، ایک ساتھ بےروزگار ہیں۔",
+"prompt": "long line of young people with folders and laptops outside an old office building on a grey morning",
+"fx": [
+"boom",
+"crowd",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "مگر ڈاک خانے کے باہر دس سال بعد پہلی بار رش ہے۔",
+"prompt": "a cheerful old postman with a bicycle and a huge bag of letters in front of an old brick post office, people gathering around him",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "فیکٹریاں رک گئیں، کیونکہ کس کو کتنا مال چاہیے، کوئی نہیں جانتا۔",
+"prompt": "a huge silent factory hall with stopped machines and mountains of cardboard boxes, one worker sitting alone",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "اور عجیب بات، گلیوں میں بچے دوبارہ کھیلنے لگے۔",
+"prompt": "many children playing cricket in a narrow old city lane at sunset, a ball in the air, grandparents watching from doorsteps",
+"fx": [
+"light",
+"crowd"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "کتابوں کی دکانیں بھر گئیں، کیونکہ جواب اب صرف کتابوں میں ہیں۔",
+"prompt": "a crowded old library with tall wooden shelves, young people sitting on the floor reading by warm lamp light",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "لوگ راستہ پوچھنے کے لیے پھر اجنبیوں سے بات کرتے ہیں۔",
+"prompt": "a motorcyclist with a paper map asking an old man at a roadside tea stall for directions, both smiling, dusty village road",
+"fx": [
+"dust"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد لوگ زیادہ سوتے ہیں، اور کم لڑتے ہیں۔",
+"prompt": "a big Pakistani family sleeping on rope beds on a rooftop under a sky full of stars, calm blue night",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "مگر ایک نقصان کبھی پورا نہیں ہوگا۔ اربوں تصویریں، ہمیشہ کے لیے غائب۔",
+"prompt": "a sad mother holding a phone with a black empty screen, faded glowing photographs dissolving into dust in the dark air around her",
+"fx": [
+"ember",
+"beat"
+]
+},
+{
+"when": "5 Saal",
+"ur": "پانچ سال بعد، ایک کمرے میں دو کمپیوٹر آپس میں جڑتے ہیں۔",
+"prompt": "two old computers connected by one cable on a wooden table in a small dark workshop, excited young engineers around it, blue glow",
+"fx": [
+"boom",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "سکرین پر پہلا پیغام آتا ہے، کیا کوئی ہے؟",
+"prompt": "an amazed young woman engineer, her face lit by the soft light of a computer screen, tears in her eyes, dark room",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "سچ بتاؤ، انٹرنیٹ کے بغیر تم ایک دن بھی رہ سکتے ہو؟",
+"prompt": "a teenager sitting on a rooftop edge wall with a dark phone in his hand, looking at the camera, city sunset behind",
+"fx": [
+"wind"
+]
+}
+]
+}

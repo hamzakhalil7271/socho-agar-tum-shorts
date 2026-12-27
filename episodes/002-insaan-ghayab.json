@@ -1,0 +1,152 @@
+{
+"id": "002-insaan-ghayab",
+"title": "Agar Saare Insaan Achanak Ghayab Ho Jayen? 🌍",
+"caption": "Socho agar kal subah duniya mein ek bhi insaan na ho. Sab se pehle kya badlega?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#earth",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر اسی سیکنڈ زمین سے سارے انسان غائب ہو جائیں، تو پیچھے کیا بچے گا؟",
+"prompt": "busy bazaar street with food stalls and parked rickshaws but completely empty of people, a dropped teacup steaming on the ground",
+"fx": [
+"wind",
+"flash"
+]
+},
+{
+"when": "1 Minute",
+"ur": "پہلے منٹ میں، بغیر ڈرائیور کی گاڑیاں ایک دوسرے سے ٹکرا رہی ہیں۔",
+"prompt": "several empty cars crashed into each other on a wide city road, smoke rising, doors closed, nobody inside",
+"fx": [
+"boom",
+"fire",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "چولہے جلتے رہ گئے، اور کئی گھروں میں آگ لگ گئی۔",
+"prompt": "an empty kitchen with a pan on a burning gas stove, flames climbing up the curtain, orange light",
+"fx": [
+"fire"
+]
+},
+{
+"when": "Din 2",
+"ur": "دوسرے دن بجلی گھر بند ہو جاتے ہیں، اور پوری زمین اندھیرے میں ڈوب جاتی ہے۔",
+"prompt": "planet Earth at night seen from orbit, the city lights going out, black continents, thin blue atmosphere",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "زیر زمین ٹرینوں کے راستے پانی سے بھرنے لگے، کیونکہ پمپ چلانے والا کوئی نہیں۔",
+"prompt": "a dark underground metro station filled with green water up to the platform, an empty train standing half under water",
+"fx": [
+"water"
+]
+},
+{
+"when": "Hafta 2",
+"ur": "گھروں کے کتے بھوک سے نکل کر گروہ بنا لیتے ہیں۔",
+"prompt": "a pack of street dogs of many colors walking down the middle of an empty wide avenue in morning fog",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "اور چڑیا گھر سے نکلا ہوا شیر، اب سڑک کا مالک ہے۔",
+"prompt": "a majestic lion standing on the roof of an abandoned car in an empty city street, sunset light behind it",
+"fx": [
+"beat"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال میں سڑکوں کی دراڑوں سے پودے نکل آئے۔",
+"prompt": "close to the ground, small green plants and yellow flowers growing out of cracks in city asphalt, empty towers behind",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "ہوا اتنی صاف ہے کہ میلوں دور کے پہاڑ نظر آتے ہیں۔",
+"prompt": "crystal clear view over an empty city towards giant snow covered mountains on the horizon, deep blue sky",
+"fx": [
+"wind"
+]
+},
+{
+"when": "20 Saal",
+"ur": "بیس سال بعد، گلیاں ندیاں بن چکی ہیں۔",
+"prompt": "a street between old buildings turned into a clear river with reeds, ducks swimming, trees growing from balconies",
+"fx": [
+"boom",
+"water"
+]
+},
+{
+"when": "",
+"ur": "گھروں کی چھتیں گر گئیں، اور اندر درخت کھڑے ہیں۔",
+"prompt": "inside a ruined living room with a collapsed roof, a tall tree growing through the sofa and carpet, sun rays",
+"fx": [
+"light"
+]
+},
+{
+"when": "100 Saal",
+"ur": "سو سال بعد، لوہے کے بڑے بڑے پل زنگ کھا کر گرنے لگتے ہیں۔",
+"prompt": "a huge rusty steel bridge breaking and falling into a wide river, birds flying away, giant splash",
+"fx": [
+"boom",
+"shake",
+"water"
+]
+},
+{
+"when": "",
+"ur": "اونچی عمارتیں اب سبز پہاڑوں جیسی لگتی ہیں۔",
+"prompt": "skyscrapers completely covered with vines and trees like green cliffs, waterfalls coming from windows, birds, mist",
+"fx": [
+"wind"
+]
+},
+{
+"when": "10000 Saal",
+"ur": "دس ہزار سال بعد، شہر کا نام و نشان مٹی کے نیچے ہے۔",
+"prompt": "cutaway view of the ground, green meadow with wild horses above, buried ruins of buildings and roads in the soil below",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "مگر ہمارا پلاسٹک اب بھی وہیں پڑا ہے، تقریباً ویسا ہی۔",
+"prompt": "a single old plastic bottle half buried in soil under a green forest floor, a sun ray falling on it",
+"fx": [
+"beat"
+]
+},
+{
+"when": "",
+"ur": "اگر تمہیں ایک چیز چھوڑ کر جانی ہو، تو کیا چھوڑو گے؟",
+"prompt": "a lone empty wooden chair on a hill facing an overgrown green city at golden sunset",
+"fx": [
+"light"
+]
+}
+]
+}

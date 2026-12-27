@@ -1,0 +1,166 @@
+{
+"id": "005-barish-nahi",
+"title": "Agar 5 Saal Tak Ek Boond Barish Na Ho? 🏜️",
+"caption": "Socho agar paanch saal tak ek boond bhi na barse. Sab se pehle kya khatam hoga?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#water",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر پانچ سال تک آسمان سے ایک قطرہ بھی نہ گرے؟",
+"prompt": "an old farmer standing in a cracked dry field looking up at an empty burning white sky, dead crops around him",
+"fx": [
+"wind",
+"dust"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "تیسرے مہینے، لوگ کہتے ہیں بس تھوڑی دیر ہے، بارش آ جائے گی۔",
+"prompt": "farmers sitting under a tree with yellow leaves beside a half dry field, looking at small clouds far away",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "مگر جھیلیں روز تھوڑی چھوٹی ہو رہی ہیں۔",
+"prompt": "a wooden fishing boat lying on dry mud far away from the shrunken lake water, birds walking around it",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 8",
+"ur": "گندم کی پوری فصل کھڑے کھڑے سوکھ گئی۔",
+"prompt": "endless field of dead brown wheat bending in hot wind, a small girl touching the dry plants, orange sun",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "روٹی کی قیمت ہر ہفتے دگنی ہو رہی ہے۔",
+"prompt": "a long worried queue at a small tandoor bakery, the baker holding up the last few flat breads",
+"fx": [
+"crowd",
+"fire"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد ڈیم کی تہہ نظر آنے لگی، اور وہاں ایک ڈوبا ہوا گاؤں نکل آیا۔",
+"prompt": "ruins of an old drowned village with stone houses appearing on the dry cracked bottom of a huge dam lake, mountains around",
+"fx": [
+"boom",
+"wind",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "بجلی بھی گئی، کیونکہ پانی ہی اسے بناتا تھا۔",
+"prompt": "a gigantic dry concrete dam with no water, tiny people walking on the dusty ground below it, evening",
+"fx": [
+"dust"
+]
+},
+{
+"when": "2 Saal",
+"ur": "دوسرے سال ریت شہروں تک پہنچ گئی۔",
+"prompt": "a gigantic wall of brown sand storm rolling over a city with towers and highways, tiny cars driving away",
+"fx": [
+"boom",
+"dust",
+"wind",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "کنویں ہزار فٹ گہرے ہیں، اور نیچے سے صرف مٹی آتی ہے۔",
+"prompt": "view down from above into a very deep dark well, a bucket on a long rope with only mud inside, hands pulling it",
+"fx": [
+"beat"
+]
+},
+{
+"when": "3 Saal",
+"ur": "اب لوگ سونا بیچ کر پانی خرید رہے ہیں۔",
+"prompt": "hands exchanging golden bangles for a clear glass bottle of water on a wooden table in a dusty market",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "جنگل ایک چنگاری سے جل اٹھتے ہیں، اور بجھانے کو کچھ نہیں۔",
+"prompt": "a dry mountain forest burning at night, a wall of flames, villagers watching from far away as silhouettes",
+"fx": [
+"fire",
+"ember"
+]
+},
+{
+"when": "4 Saal",
+"ur": "پھر سمندر کا پانی میٹھا کرنے والی بڑی بڑی مشینیں لگائی گئیں۔",
+"prompt": "enormous modern water plant with pipes and tanks on a sea coast at sunrise, workers in helmets, long pipeline into the desert",
+"fx": [
+"boom",
+"water"
+]
+},
+{
+"when": "",
+"ur": "ہر گھر رات کی نمی جمع کرنا سیکھ گیا ہے۔",
+"prompt": "big fog catching nets on a hill at dawn with shining water drops falling into clay pots, a woman collecting water",
+"fx": [
+"light"
+]
+},
+{
+"when": "5 Saal",
+"ur": "پانچویں سال، ایک بچہ پوچھتا ہے، بارش کیا ہوتی ہے؟",
+"prompt": "a small boy in dusty clothes sitting in his grandfather's lap in front of a mud house, both looking up at the sky",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "اور تبھی اس کے ہاتھ پر ایک قطرہ گرتا ہے۔",
+"prompt": "extreme close view of one shining water drop splashing on the open dusty palm of a child, dark clouds behind",
+"fx": [
+"rain",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "پورا شہر سڑکوں پر نکل آیا، کوئی چھتری نہیں کھولتا۔",
+"prompt": "a big crowd dancing with open arms in heavy rain on a city street, faces up, laughing and crying",
+"fx": [
+"rain",
+"thunder",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "آج تم نے کتنا پانی ضائع کیا؟",
+"prompt": "a dripping kitchen tap in a dark room, one glowing water drop falling, extreme close view",
+"fx": [
+"beat"
+]
+}
+]
+}

@@ -1,0 +1,153 @@
+{
+"id": "007-petrol-khatam",
+"title": "Agar Petrol Hamesha Ke Liye Khatam Ho Jaye? ⛽",
+"caption": "Socho agar kal se duniya mein petrol ki ek boond na bache. Kaun bachega?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#petrol",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر آج رات بارہ بجے، دنیا کا سارا پٹرول ختم ہو جائے؟",
+"prompt": "a fuel nozzle in a hand with one last golden drop falling from it at night, blurred petrol station lights behind",
+"fx": [
+"beat",
+"flash"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن گاڑیاں جہاں تھیں، وہیں رک گئیں۔",
+"prompt": "a ten lane highway full of stopped cars and trucks at sunrise, people standing outside on the road, view from above",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "سائیکل بیچنے والا آج شہر کا سب سے امیر آدمی ہے۔",
+"prompt": "a happy old bicycle shop owner surrounded by a big crowd holding out money, bicycles hanging everywhere",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Din 5",
+"ur": "پانچویں دن سبزی منڈی خالی ہے، کیونکہ ٹرک گاؤں میں کھڑے ہیں۔",
+"prompt": "colorful decorated Pakistani trucks loaded with rotting tomatoes standing on a village road, a driver sitting on the step",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "شہر میں کچرا اٹھانے والا بھی کوئی نہیں رہا۔",
+"prompt": "big piles of garbage bags in a narrow city street, crows flying, a man covering his nose while walking by",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Hafta 3",
+"ur": "سمندر میں ہزاروں جہاز بغیر ایندھن کے تیر رہے ہیں۔",
+"prompt": "a gigantic cargo ship drifting without power on a wide empty ocean, small sailors on the deck looking at the horizon",
+"fx": [
+"boom",
+"water",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "ہوائی جہاز اب صرف لوہے کے بڑے بڑے گھر ہیں۔",
+"prompt": "a family living inside an old parked passenger airplane, clothes drying on the wing, desert airport, evening",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "گھوڑے اور گدھے کی قیمت گاڑی سے زیادہ ہو گئی۔",
+"prompt": "a proud man on a decorated horse cart passing a dusty expensive sports car with grass growing around it, city street",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "کھیتوں میں ٹریکٹر کی جگہ پھر سے بیل ہیں۔",
+"prompt": "a farmer with two strong oxen ploughing a field at foggy sunrise, an old rusty tractor in the background",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 8",
+"ur": "جہاں گاڑیاں کھڑی تھیں، وہاں لوگوں نے سبزیاں اگا لیں۔",
+"prompt": "a big city car park turned into a green vegetable garden, women picking vegetables between old cars full of plants",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "اور آسمان، جو ہمیشہ دھندلا تھا، اب نیلا ہے۔",
+"prompt": "a wide city skyline under a perfectly clear deep blue sky with kites flying, people on rooftops looking up",
+"fx": [
+"wind",
+"light"
+]
+},
+{
+"when": "2 Saal",
+"ur": "دو سال بعد، ریل گاڑیاں سورج کی بجلی سے دوڑتی ہیں۔",
+"prompt": "a modern electric train with solar panels on its roof crossing a stone bridge in green Pakistani mountains, morning sun",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "بچے پرانی کاروں کو دیکھ کر پوچھتے ہیں، یہ دھواں کیوں چھوڑتی تھیں؟",
+"prompt": "children looking at a shiny old car inside a museum hall, a teacher pointing at it, soft light",
+"fx": [
+"beat"
+]
+},
+{
+"when": "10 Saal",
+"ur": "دس سال بعد شہر خاموش ہیں، اور پرندوں کی آواز سنائی دیتی ہے۔",
+"prompt": "a quiet green city avenue with trees, trams and bicycles, a flock of birds flying over, golden morning",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "جسے ہم تباہی سمجھے تھے، وہ ایک نئی شروعات تھی۔",
+"prompt": "a rusty abandoned petrol station covered with flowers and green vines, butterflies, warm sun rays",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "تم پہلے مہینے میں کیا کرتے، سائیکل لیتے یا گھوڑا؟",
+"prompt": "a young Pakistani man standing on an empty highway between a bicycle and a horse, looking at the camera, sunset",
+"fx": [
+"wind",
+"beat"
+]
+}
+]
+}

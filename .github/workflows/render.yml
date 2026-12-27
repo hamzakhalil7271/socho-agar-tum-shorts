@@ -1,0 +1,69 @@
+name: Make Socho Agar Tum video
+on:
+  schedule: [{cron: '20 20 * * *'}, {cron: '20 2 * * *'}, {cron: '10 7 * * *'}]   # later runs only work if the earlier one failed
+  workflow_dispatch:
+    inputs: {number: {description: 'Episode number like 003 (empty = next one)', required: false, default: ''}}
+permissions: {contents: write}
+concurrency: {group: repo-writes, cancel-in-progress: false}
+env: {SDCPP: 75c49f8551fd1c9fb2b7747a78311a138a7e29e6}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    outputs: {n: '${{ steps.p.outputs.n }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env: {EVENT: '${{ github.event_name }}', PICK: '${{ inputs.number }}'}
+        run: python3 plan.py
+      - if: steps.p.outputs.n != ''
+        id: sd
+        uses: actions/cache@v4
+        with: {path: sd-cli, key: 'sdcli-${{ env.SDCPP }}-avx2'}
+      - if: steps.p.outputs.n != '' && steps.sd.outputs.cache-hit != 'true'
+        run: |
+          git clone -q https://github.com/leejet/stable-diffusion.cpp /tmp/sd; cd /tmp/sd; git checkout -q $SDCPP; git submodule -q update --init --recursive
+          cmake -B b -DCMAKE_BUILD_TYPE=Release -DSD_WEBP=OFF -DSD_WEBM=OFF -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON -DGGML_BMI2=ON >/dev/null
+          cmake --build b -j4 --target sd-cli 2>&1 | tail -3; cp b/bin/sd-cli $GITHUB_WORKSPACE/sd-cli
+      - if: steps.p.outputs.n != ''
+        env: {N: '${{ steps.p.outputs.n }}'}
+        run: |
+          python3 pack.py || echo "::warning::episode check"; mkdir -p w; cp "episodes/$N.json" w/ep.json; chmod +x sd-cli
+      - if: steps.p.outputs.n != ''
+        uses: actions/upload-artifact@v4
+        with: {name: start, path: "w\nsd-cli\n", retention-days: 2}
+  art:
+    needs: plan
+    if: needs.plan.outputs.n != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    strategy: {fail-fast: false, matrix: {k: [0,1,2,3,4,5,6,7,8,9]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: start}
+      - run: chmod +x sd-cli; bash models.sh all; python3 art.py w/ep.json w/art ${{ matrix.k }} 10 || python3 art.py w/ep.json w/art ${{ matrix.k }} 10; rm -f w/art/err.txt w/art/*.part.png
+      - uses: actions/upload-artifact@v4
+        with: {name: 'art-${{ matrix.k }}', path: w/art, retention-days: 2}
+  film:
+    needs: [plan, art]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env: {GH_TOKEN: '${{ github.token }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - uses: actions/download-artifact@v4
+        with: {name: start}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'art-*', path: w/art, merge-multiple: true}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -yqq ffmpeg >/dev/null; pip install -q edge-tts==7.4.2 numpy opencv-python-headless onnxruntime pillow; bash models.sh depth
+          ID=$(python3 -c "import json;print(json.load(open('w/ep.json'))['id'])"); python3 voice.py w/ep.json w/s.json; python3 comp.py w/s.json w/art "$ID.mp4"; python3 check.py w/s.json w/art "$ID.mp4"
+          ffmpeg -y -v error -ss 1 -i "$ID.mp4" -frames:v 1 -q:v 3 "$ID-cover.jpg"
+          python3 release_json.py "$ID" "${{ github.repository }}"
+          gh release delete "$ID" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$ID" "$ID.mp4" "$ID-cover.jpg" -t "$ID" -n "Socho Agar Tum"
+          git config user.name sat-bot; git config user.email sat-bot@users.noreply.github.com
+          git add ready; git commit -qm "Ready: $ID"; for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 7; done; exit 1

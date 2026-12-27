@@ -1,0 +1,160 @@
+{
+"id": "006-samandar-sheher",
+"title": "Agar Samandar Karachi Ke Andar Aa Jaye? 🌊",
+"caption": "Socho samandar har mahine thora aur upar aaye. Tumhara ghar kab dooba hoga?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#karachi",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر سمندر اوپر اٹھنا شروع کر دے، اور رکنے کا نام نہ لے؟",
+"prompt": "a gigantic dark sea with huge waves standing against a coastal megacity with towers, tiny people on the sea wall",
+"fx": [
+"water",
+"wind",
+"boom"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "پہلے مہینے پانی صرف ساحل کی دکانوں تک آیا، لوگ ویڈیو بنا رہے ہیں۔",
+"prompt": "sea water around small beach food stalls and plastic chairs, people standing ankle deep and filming with phones",
+"fx": [
+"boom",
+"water",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "مگر نلکوں سے نکلنے والا پانی، نمکین ہو چکا ہے۔",
+"prompt": "a woman in a kitchen making a disgusted face after tasting a glass of water, cloudy water running from the tap",
+"fx": [
+"water"
+]
+},
+{
+"when": "Mahina 4",
+"ur": "سمندر کنارے کی مہنگی ترین عمارتیں، اب کوئی مفت بھی نہیں لیتا۔",
+"prompt": "luxury glass apartment towers standing in sea water, waves breaking against the entrance, empty balconies, grey light",
+"fx": [
+"boom",
+"water",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "کار پارکنگ کے اندر مچھلیاں تیر رہی ہیں۔",
+"prompt": "underwater view of a flooded basement car park, silver fish swimming between parked cars, light rays from above",
+"fx": [
+"water"
+]
+},
+{
+"when": "Mahina 8",
+"ur": "بندرگاہ ڈوب گئی، ہزاروں کنٹینر سمندر میں بہہ گئے۔",
+"prompt": "hundreds of colorful shipping containers floating in a flooded port between leaning cranes, storm sky",
+"fx": [
+"boom",
+"water",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "اور جس ملک میں مال نہیں آتا، وہاں دکانیں خالی ہو جاتی ہیں۔",
+"prompt": "empty bazaar shops with half closed shutters, a shopkeeper sitting on an empty crate, water on the floor",
+"fx": [
+"wind"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد، بسوں کی جگہ کشتیاں چلتی ہیں۔",
+"prompt": "colorful wooden boats painted like Pakistani trucks carrying passengers through a flooded city avenue, traffic lights above the water",
+"fx": [
+"boom",
+"water",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "پانچویں منزل اب گراؤنڈ فلور ہے۔",
+"prompt": "people stepping from a boat through a window into an apartment building, washing lines, water covering the lower floors",
+"fx": [
+"water"
+]
+},
+{
+"when": "2 Saal",
+"ur": "دو کروڑ لوگ اونچے علاقوں کی طرف چل پڑے۔",
+"prompt": "an endless line of trucks, buses and people with luggage climbing a mountain road away from a flooded coast, evening light",
+"fx": [
+"boom",
+"dust",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "اتنے لوگوں کے لیے زمین کم ہے، اور خیمے بھی۔",
+"prompt": "a giant camp of white tents on brown hills reaching to the horizon, smoke from cooking fires, children running",
+"fx": [
+"wind",
+"crowd"
+]
+},
+{
+"when": "5 Saal",
+"ur": "پھر انجینئروں نے ہار ماننے کے بجائے، پانی پر گھر بنائے۔",
+"prompt": "a beautiful floating neighbourhood with wooden houses, small gardens and solar roofs connected by bridges on calm sea",
+"fx": [
+"boom",
+"water",
+"light"
+]
+},
+{
+"when": "",
+"ur": "پرانے شہر کے اوپر اب مرجان اور مچھلیاں رہتی ہیں۔",
+"prompt": "underwater view of a sunken city street with coral growing on cars and street lamps, turtles and colorful fish, blue light",
+"fx": [
+"water"
+]
+},
+{
+"when": "10 Saal",
+"ur": "بچے غوطہ لگا کر دیکھتے ہیں، دادا کا گھر کہاں تھا۔",
+"prompt": "a boy with a diving mask swimming down to an old sunken house with a painted door, sun rays through blue water",
+"fx": [
+"boom",
+"water",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "سمندر ہمارا دشمن نہیں تھا، ہم نے اس کی جگہ لے لی تھی۔",
+"prompt": "calm golden sea at sunset with the tops of a few old towers standing out of the water, seabirds flying",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "تمہارا شہر سمندر سے کتنا اوپر ہے، پتا ہے؟",
+"prompt": "an old fisherman in a small boat beside the top of a sunken building looking at the camera, dusk",
+"fx": [
+"water",
+"beat"
+]
+}
+]
+}

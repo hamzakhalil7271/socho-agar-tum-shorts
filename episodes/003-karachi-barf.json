@@ -1,0 +1,155 @@
+{
+"id": "003-karachi-barf",
+"title": "Agar Karachi Mein 1 Saal Tak Barf Girti Rahe? ❄️",
+"caption": "Socho Karachi mein barf shuru ho aur ruke hi na. Tum kahan jaoge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#karachi",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو کراچی میں آج رات برف پڑنا شروع ہو، اور پورا سال نہ رکے؟",
+"prompt": "snow falling over a warm lit seaside South Asian megacity at night, first white layer on the rooftops, people looking up from balconies",
+"fx": [
+"snow"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن پورا شہر جشن منا رہا ہے۔",
+"prompt": "joyful Pakistani children and adults in thin shalwar kameez throwing snowballs on a street with rickshaws, snow falling",
+"fx": [
+"boom",
+"snow",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "سمندر کنارے اونٹ برف پر کھڑا ہے، اور ہر کوئی تصویر لے رہا ہے۔",
+"prompt": "a decorated camel standing on a snow covered beach beside the grey sea, amazed people taking photos",
+"fx": [
+"snow"
+]
+},
+{
+"when": "Din 4",
+"ur": "چوتھے دن ہنسی رک گئی، کیونکہ کسی گھر میں ہیٹر ہی نہیں۔",
+"prompt": "a Pakistani family wrapped in many blankets and quilts sitting close together in a cold room, visible breath, frost on the window",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "پانی کے پائپ جم کر پھٹ رہے ہیں۔",
+"prompt": "close view of a burst metal water pipe on a wall covered with thick ice and long icicles",
+"fx": [
+"snow"
+]
+},
+{
+"when": "Hafta 2",
+"ur": "گاڑیاں برف میں دب گئیں، اور سڑکیں غائب ہو گئیں۔",
+"prompt": "a city road buried in deep snow, only the roofs of cars and a colorful bus sticking out, people walking in a line",
+"fx": [
+"boom",
+"snow",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "کمزور چھتیں برف کا وزن نہیں اٹھا پا رہیں۔",
+"prompt": "an old low house with its roof bending and breaking under a huge load of snow, people running out into the lane",
+"fx": [
+"snow",
+"shake"
+]
+},
+{
+"when": "Mahina 2",
+"ur": "بندرگاہ جم گئی، اور جہاز وہیں پھنس گئے۔",
+"prompt": "giant cargo ships stuck in thick cracked sea ice at a port with cranes covered in snow, grey sky",
+"fx": [
+"boom",
+"snow"
+]
+},
+{
+"when": "",
+"ur": "لکڑی اب سونے سے مہنگی ہے، لوگ اپنا فرنیچر جلا رہے ہیں۔",
+"prompt": "people warming their hands around a burning wooden chair and table in a metal barrel at night in the snow, sparks",
+"fx": [
+"ember",
+"snow"
+]
+},
+{
+"when": "Mahina 5",
+"ur": "لوگ اب پہلی منزل کی کھڑکی سے باہر نکلتے ہیں، کیونکہ نیچے صرف برف ہے۔",
+"prompt": "a man climbing out of an upper floor apartment window directly on to deep snow that covers the lower floors, wooden sledge beside him",
+"fx": [
+"boom",
+"snow"
+]
+},
+{
+"when": "",
+"ur": "گرم ملکوں کے درخت مر گئے، اور کھیتوں میں کچھ نہیں اگتا۔",
+"prompt": "dead frozen palm trees and mango trees in a white field under a dark grey sky, a farmer kneeling in the snow",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 8",
+"ur": "شہر نے برف کے نیچے رہنا سیکھ لیا۔ سرنگیں، بازار، اور گرم چائے۔",
+"prompt": "a glowing market inside a tunnel carved in blue ice, tea seller with steam, lanterns, people in warm shawls",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "بچے سکول اب سلیج پر جاتے ہیں۔",
+"prompt": "happy Pakistani school children with bags riding a wooden sledge pulled by dogs between snow covered buildings",
+"fx": [
+"snow"
+]
+},
+{
+"when": "1 Saal Baad",
+"ur": "پھر ایک صبح، بادل ہٹے، اور سورج نکل آیا۔",
+"prompt": "golden sun breaking through clouds above a megacity buried in sparkling snow, people standing on roofs with raised arms",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "مگر اب اصل خطرہ شروع ہوا، کیونکہ ساری برف پانی بننے والی ہے۔",
+"prompt": "massive meltwater flood rushing between snowy buildings with ice blocks, view from a rooftop, bright sky",
+"fx": [
+"water",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "بتاؤ، برف میں رہو گے یا شہر چھوڑ دو گے؟",
+"prompt": "a young man in a shawl standing on a snowy rooftop looking at the frozen city and then at the camera, breath visible",
+"fx": [
+"snow",
+"beat"
+]
+}
+]
+}

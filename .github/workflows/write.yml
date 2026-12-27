@@ -1,0 +1,23 @@
+name: Write new episodes
+on:
+  schedule: [{cron: '20 9 * * *'}, {cron: '20 15 * * *'}]
+  workflow_dispatch:
+    inputs: {count: {description: 'How many', required: false, default: '1'}}
+permissions: {contents: write}
+concurrency: {group: write-episodes, cancel-in-progress: false}
+env: {PYTHONUNBUFFERED: '1'}
+jobs:
+  write:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 5}
+      - env: {GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}', COUNT: '${{ inputs.count }}', EVENT: '${{ github.event_name }}', GH_TOKEN: '${{ github.token }}'}
+        run: |
+          left=$(( $(ls episodes/*.json | wc -l) - $(ls ready/*.json 2>/dev/null | wc -l) )); echo "episodes left: $left"
+          if [ "$EVENT" = schedule ]; then [ "$left" -ge 30 ] || timeout 35m python3 writer.py 1 || echo "::warning::no new episode today"; else python3 writer.py "$COUNT"; fi
+          python3 pack.py
+          git config user.name sat-bot; git config user.email sat-bot@users.noreply.github.com
+          git add episodes; git diff --cached --quiet || { git commit -qm "New episodes"; for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done; }
+          if [ "$left" -le 2 ] && git diff --quiet HEAD~1 -- episodes 2>/dev/null; then echo "::error::only $left episodes left and the writer made none"; exit 1; fi
