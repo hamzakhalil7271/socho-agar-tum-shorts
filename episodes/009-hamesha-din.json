@@ -1,6 +1,6 @@
 {
 "id": "009-hamesha-din",
-"title": "Agar Suraj Kabhi Na Doobe Aur Din Ho? ☀️",
+"title": "Agar Suraj Poora Saal Na Doobe To Kya Hoga? ☀",
 "caption": "Socho agar ek saal tak lagataar roshni rahe. Zindagi kaise badlegi?",
 "hashtags": [
 "#sochoagartum",
@@ -19,7 +19,7 @@
 ]
 },
 {
-"when": "Din Das",
+"when": "Din 10",
 "ur": "دس دن بعد، گرمی سے زمین تپ جاتی ہے اور پودے مرجھانے لگتے ہیں۔",
 "prompt": "close up of cracked dry mud in a park with dead yellow grass blades under intense overhead sun",
 "fx": [
@@ -36,7 +36,7 @@
 ]
 },
 {
-"when": "Mahina Ek",
+"when": "Mahina 1",
 "ur": "پہلے مہینے میں، لوگوں کو لگاتار روشنی کی وجہ سے نیند آنا بند ہو جاتی ہے۔",
 "prompt": "medium shot of a Pakistani man sitting on a bed in a room with heavy closed curtains, rubbing his tired eyes",
 "fx": [
@@ -45,15 +45,15 @@
 },
 {
 "when": "",
-"ur": "شہر کے نیچے بیسمنٹ اور کھدائی کر کے سرنگیں بنائی جاتی ہیں۔",
+"ur": "لوگ گھروں کے نیچے تہہ خانے اور سرنگیں کھودنے لگتے ہیں۔",
 "prompt": "wide shot of workers digging a deep underground concrete tunnel with bright white work lamps",
 "fx": [
 "light"
 ]
 },
 {
-"when": "Mahina Teen",
-"ur": "تین مہینے گزرنے پر، زمین کے اندر دو کلومیٹر نیچے کالونی آباد کی جاتی ہے۔",
+"when": "Mahina 3",
+"ur": "تین مہینے بعد، پورے محلے زمین کے نیچے رہنے لگتے ہیں۔",
 "prompt": "wide angle view of an underground city square with neon signs glowing and people walking around",
 "fx": [
 "boom"
@@ -68,7 +68,7 @@
 ]
 },
 {
-"when": "Mahina Chhe",
+"when": "Mahina 6",
 "ur": "چھ مہینے بعد، زیر زمین بازاروں میں سونے کے لئے تین الگ شفٹیں بن جاتی ہیں۔",
 "prompt": "crowded underground market street with neon blue and pink lights where people are buying vegetables",
 "fx": [
@@ -85,7 +85,7 @@
 ]
 },
 {
-"when": "Mahina Nau",
+"when": "Mahina 9",
 "ur": "نو مہینے بیتنے پر، زمین پر پانی کے ذخیرے سوکھ کر بھاپ بن جاتے ہیں۔",
 "prompt": "wide drone shot of a completely dry empty riverbed with white salt crust under a fierce white sun",
 "fx": [
@@ -101,8 +101,8 @@
 ]
 },
 {
-"when": "Ek Saal",
-"ur": "پورے ایک سال بعد، سطح زمین پر کوئی بھی جاندار باقی نہیں رہتا۔",
+"when": "1 Saal",
+"ur": "پورے ایک سال بعد، زمین کے اوپر سبز رنگ کہیں نظر نہیں آتا۔",
 "prompt": "wide panoramic shot of a barren desert landscape with white bleached earth under a giant motionless sun",
 "fx": [
 "boom",

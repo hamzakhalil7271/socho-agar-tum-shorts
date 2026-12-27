@@ -44,7 +44,7 @@ Give 6 very different ideas (nature, city life, body, animals, technology, sky, 
                 E=ask(f'''Write one episode about: {it['idea']} Twist: {it['shape']}
 Simple spoken Pakistani Urdu, short strong sentences like a film narrator, Urdu script, numbers as Urdu words, no English letters. 16-19 scenes, 8-15 words per scene, 190-240 words in total.
 Scene 1 = shocking hook question. Then the change grows step by step, every scene a NEW concrete consequence that surprises (never general talk). Around two thirds in people adapt, then a turn that nobody expected, one quiet strong thought, and the last scene is a question to the viewer.
-Consequences must be scientifically sensible. No invented statistics, no "scientists say".
+Consequences must be scientifically sensible. No invented statistics, no "scientists say". No claims about health, weight or medicine. Time labels always with digits.
 "when": time label in Roman Urdu like "Din 1", "Hafta 2", "Mahina 6", "1 Saal", only on the scene where a new stage starts, 6-8 different labels, else "". Choose the time steps that fit this idea. Scene 1 has "".
 "prompt": English description of ONE clear photorealistic picture that shows exactly what the sentence says: subject, action, place, light. Pakistani people and places where it fits. No text, signs, screens with words, blood, dead people, flags, religious buildings or weapons. Every scene another place and camera distance.
 "fx": 0-3 of {json.dumps(sorted(FX))}; use "boom" on every scene with a time label.

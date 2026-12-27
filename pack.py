@@ -10,6 +10,7 @@ def check(e):
     if not 12<=len(e.get('title',''))<=85: r.append('title must have 12-85 characters')
     w=[s.get('when','') for s in S if s.get('when')]
     if not 5<=len(w)<=9 or len(set(w))!=len(w): r.append('needs 5-8 different time labels')
+    if any(not re.search(r'\d',x) for x in w): r.append('every time label needs a digit, like Din 1 or Mahina 6')
     if S and S[0].get('when'): r.append('the first scene is the hook and has no time label')
     for i,s in enumerate(S):
         k=len(s['ur'].split())
