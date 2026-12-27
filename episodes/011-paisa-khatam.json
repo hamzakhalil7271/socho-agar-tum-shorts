@@ -1,0 +1,157 @@
+{
+"id": "011-paisa-khatam",
+"title": "Agar Pakistan Se Sab Note Gayab Ho Jayen? 💸",
+"caption": "Socho agar rupaye ki qadar khatam ho jaye aur sirf cheezein chalein. Kya tumhare paas badalne ko kuch hai?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#barter",
+"#pakistan",
+"#economy"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر جیب میں رکھا ہر نوٹ کاغذ کا ٹکڑا بن جائے؟",
+"prompt": "A man looking at a crumpled Pakistani currency note in his hand with a confused face in a crowded bazaar, soft daylight.",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن اے ٹی ایم مشین کے سامنے لمبی مایوس قطاریں لگ گئیں۔",
+"prompt": "A long queue of worried people standing in front of a dark, non-functional ATM machine in a city street, evening.",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "دکانداروں نے نوٹ لینے سے صاف انکار کر دیا ہے۔",
+"prompt": "A shopkeeper shaking his head no while looking at a customer holding out money, interior of a small grocery store.",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "اب آٹا لینے کے لیے گھر کے برتن بازار جا رہے ہیں۔",
+"prompt": "A woman trading a shiny metal cooking pot for a small bag of flour at a street corner, daylight.",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "چائے کی پتی کی قیمت سونے سے بھی زیادہ ہو گئی ہے۔",
+"prompt": "Close up of a small tea packet being exchanged for a gold ring on a wooden stall table.",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "موبائل بیلنس بے معنی ہے، اب اس کی کوئی قدر نہیں۔",
+"prompt": "A man looking at his smartphone screen showing no signal and zero balance in a dark, gloomy alley.",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "لوگ اب سمارٹ فون کے بدلے بکریاں خرید رہے ہیں۔",
+"prompt": "A farmer holding a goat's rope while a city man hands him a high-end smartphone in a muddy rural field.",
+"fx": [
+"shake"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "شہر کے امیر اب گاؤں کی زمین پر کام کر رہے ہیں۔",
+"prompt": "A well-dressed man in a suit digging dirt with a spade in a farm field under the hot sun.",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "تعلیم اور ڈگری کی جگہ اب جسمانی محنت نے لے لی۔",
+"prompt": "A young man carrying a heavy sack of wheat on his back, sweat on his forehead, rural farm landscape.",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "پرانے سکے اب تاریخ کا حصہ بن کر دفن ہو گئے۔",
+"prompt": "A child playing with old, worthless coins in the dirt, creating patterns in the sand, bright afternoon sun.",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "بجلی کا نظام درہم برہم، اب ہر گھر میں چولہا ہے۔",
+"prompt": "A silhouette of a small house with smoke rising from a traditional clay stove at sunset.",
+"fx": [
+"fire"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد، لوگ اپنی ضرورت خود پیدا کرنے لگے۔",
+"prompt": "A family working together to grow vegetables in a small backyard garden, happy and focused, clear sky.",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "سب کچھ بدل گیا، مگر انسانی لالچ ویسا ہی ہے۔",
+"prompt": "Two neighbors looking at each other with suspicion while holding bags of grain, close up shot, intense eyes.",
+"fx": [
+"beat"
+]
+},
+{
+"when": "2 Saal",
+"ur": "پھر ایک عجیب خبر آئی، کسی نے پرانا سونا نکالا۔",
+"prompt": "An old man pulling a hidden box of gold coins from under the floorboards of a dark mud room.",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "دوبارہ وہی امیر اور غریب کا فرق بن گیا۔",
+"prompt": "A man with gold coins surrounded by people begging for food, standing in the middle of a village square.",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "3 Saal",
+"ur": "کیا تاریخ خود کو دوبارہ دہرانے کے لیے تیار ہے؟",
+"prompt": "A wide angle shot of a burning market at night, shadows dancing on walls, fire embers floating in the air.",
+"fx": [
+"boom",
+"fire",
+"ember"
+]
+},
+{
+"when": "",
+"ur": "تمہاری جیب میں جو ہے، کیا وہ صرف کاغذ ہے؟",
+"prompt": "A close up of a hand holding a single currency note against a blurred city sunset, questioning look.",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
