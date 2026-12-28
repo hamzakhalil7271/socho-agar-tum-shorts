@@ -1,0 +1,150 @@
+{
+"id": "014-aadhi-kashish",
+"title": "Agar Zameen Ki Kashish Aadhi Reh Jaye? 🌌",
+"caption": "Socho agar duniya mein har cheez ka wazan aadha ho jaye. Kya tum chal paoge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#gravity",
+"#science",
+"#urdu"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر زمین کی کشش اچانک آدھی رہ جائے، تو ہم کہاں جائیں گے؟",
+"prompt": "A man standing on a busy Lahore street looking up at the sky with a confused expression, cinematic lighting.",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن ہر قدم پر انسان معمول سے زیادہ اونچا اچھلتے ہیں۔",
+"prompt": "A person in a local market lifting feet too high and floating slightly above the pavement, dust rising.",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "تیزی سے چلنا اب ناممکن ہے، ہر قدم ایک چھلانگ ہے۔",
+"prompt": "A man running in a park but each step turns into a slow motion jump, blurry background.",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "گاڑیاں سڑک پر پکڑ نہیں رکھ پاتیں اور پھسل رہی ہیں۔",
+"prompt": "A small car sliding sideways on a highway with tires barely touching the asphalt, motion blur.",
+"fx": [
+"boom",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "پانی کے گلاس سے قطرے ہوا میں تیرنے لگتے ہیں۔",
+"prompt": "Close up of a glass on a wooden table, water droplets hovering just above the surface of the water.",
+"fx": [
+"water"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "درختوں کی جڑیں مٹی سے باہر نکل کر ڈھیلی پڑ گئی ہیں۔",
+"prompt": "A park scene where trees look slightly unstable and the soil around them is loose and cracked.",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "پرندے پر پھیلائے بغیر ہی بلندی پر تیر رہے ہیں۔",
+"prompt": "A wide shot of a hawk gliding effortlessly in the sky without flapping its wings at all.",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "لوگ اب کمر پر بھاری پتھر باندھ کر چلتے ہیں۔",
+"prompt": "A Pakistani man walking in a bazaar wearing a heavy backpack filled with bricks to stay grounded.",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "گھروں کا ہلکا سامان فرش سے کچھ اوپر اٹھ گیا ہے۔",
+"prompt": "An interior of a house with light objects like cushions and papers hovering slightly off the floor.",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "شہر کے سارے غبارے آسمان کی طرف تیزی سے اٹھتے ہیں۔",
+"prompt": "Colorful balloons escaping from a street vendor's hand and flying straight up into the blue sky.",
+"fx": [
+"boom",
+"flash"
+]
+},
+{
+"when": "",
+"ur": "کھیلوں کے میدان میں گیندیں اب واپس نیچے نہیں آتیں۔",
+"prompt": "A cricket match where the ball is hit and keeps rising slowly into the atmosphere, players watching.",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Mahina 9",
+"ur": "سمندر کی لہریں اب بہت اونچی اور سست اٹھتی ہیں۔",
+"prompt": "A beach view where the ocean waves are massive and moving in slow motion, spray in the air.",
+"fx": [
+"boom",
+"water"
+]
+},
+{
+"when": "",
+"ur": "ایک عجیب خاموشی پوری دنیا پر چھا گئی ہے۔",
+"prompt": "A quiet village square at sunset with people sitting still, everything looking surreal and calm.",
+"fx": [
+"wind"
+]
+},
+{
+"when": "1 Saal",
+"ur": "اچانک کششِ ثقل بحال ہوتی ہے اور سب کچھ نیچے گرتا ہے۔",
+"prompt": "An object falling rapidly back to the ground, creating a small crater in the dirt, intense focus.",
+"fx": [
+"boom",
+"shake",
+"thunder"
+]
+},
+{
+"when": "",
+"ur": "سب کچھ پہلے جیسا ہو گیا مگر خوف اب بھی باقی ہے۔",
+"prompt": "People standing on the street looking at their feet, testing the gravity, relieved expressions.",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "اگر تمہارا ہر قدم ایک پرواز بن جائے، تو کیا تم واپس آؤ گے؟",
+"prompt": "A silhouette of a person standing on a mountain edge looking at the stars, vast night sky.",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
