@@ -1,0 +1,173 @@
+{
+"id": "013-namak-khatam",
+"title": "Agar 1 Saal Ke Liye Namak Ka Zaiqa Khatam Ho Jaye To Kya Hoga? 🧂",
+"caption": "Socho agar duniya ke tamam namak ka zaiqa ek saal ke liye chala jaye. Kya tum pheeka khana kha sakoge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#biryani",
+"#namak",
+"#urdu"
+],
+"scenes": [
+{
+"when": "",
+"ur": "کیا ہوگا اگر گرم گرم مصالحے دار بریانی اچانک ریت کی طرح بے ذائقہ ہو جائے؟",
+"prompt": "split view of a steaming hot colorful Pakistani biryani plate transitioning into a dull grey dry texture, high detail food photography",
+"fx": [
+"flash",
+"beat"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن نمک اپنا بنیادی ذائقہ کھو دیتا ہے، سمندر کا پانی بھی سادہ لگتا ہے۔",
+"prompt": "a close up of white sea salt crystals falling into clear water, morning sunlight, gentle waves on a sandy beach behind",
+"fx": [
+"boom",
+"water"
+]
+},
+{
+"when": "",
+"ur": "کراچی کے ہوٹلوں میں گرما گرم کباب بے ذائقہ گتے کی طرح محسوس ہوتے ہیں۔",
+"prompt": "a disappointed Pakistani man looking at a fresh grilled seekh kabab on a plate in a bustling outdoor restaurant at night",
+"fx": [
+"crowd",
+"fire"
+]
+},
+{
+"when": "Din 3",
+"ur": "تیسرے دن چپس اور نمکین بسکٹ بنانے والے کارخانے یکدم بند ہو جاتے ہیں۔",
+"prompt": "dark silent food manufacturing factory conveyor belt with motionless snack packages, yellow overhead lighting",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "مکھن اور اچار کا تیکھا پن غائب ہو جاتا ہے، ہر چیز پھیکی پڑ جاتی ہے۔",
+"prompt": "close view of a traditional clay jar of mango pickle beside fresh white butter on a wooden table, soft window light",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Hafta 2",
+"ur": "دوسرے ہفتے نان بائی پریشان ہیں، کیونکہ نمک بے ذائقہ ہونے سے ذائقے کا توازن بگڑ جاتا ہے۔",
+"prompt": "a traditional Pakistani baker looking confused at flat unrisen naan dough inside a hot tandoor oven, smoke rising",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "لوگوں کے نمک چھوڑنے کی وجہ سے محفوظ گوشت اور مچھلی خراب ہونے لگتے ہیں۔",
+"prompt": "close shot of dried salty fish lying on wooden racks under the hot sun at a coastal fishing village",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "پہلے مہینے لوگ گوداموں میں پڑا بیکار نمک ندیوں میں بہانے لگے۔",
+"prompt": "heavy burlap sacks of coarse salt being emptied into a flowing river from a stone bridge, white dust in air",
+"fx": [
+"boom",
+"water"
+]
+},
+{
+"when": "",
+"ur": "لاہور کی مصالحہ منڈی میں خاموشی چھا گئی، سرخ مرچ صرف جلن دیتی ہے ذائقہ نہیں۔",
+"prompt": "wide view of a quiet spice bazaar in Lahore, colorful mounds of red chilli powder and turmeric, worried shopkeeper sitting",
+"fx": [
+"crowd",
+"dust"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "تیسرے مہینے گھروں کے دسترخوان پر خاموشی ہے، کھانا اب صرف ایک مجبوری بن گیا۔",
+"prompt": "a Pakistani family sitting around a dining mat in a living room, eating silently with plain expression, evening lamp light",
+"fx": [
+"boom",
+"beat"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "چھٹے مہینے شمالی علاقہ جات کے لوگ جنگلی جڑی بوٹیاں اور سماق تلاش کرتے ہیں۔",
+"prompt": "a Pakistani villager picking wild green herbs and reddish berries on a rocky green mountain slope in Gilgit, sunny morning",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "پہاڑی جڑی بوٹیوں کو پیس کر ایک نیا قدرتی چٹپٹا ذائقہ تیار ہوتا ہے۔",
+"prompt": "close up hands crushing fresh wild green herbs and dark berries on a rough stone mortar pestle, rich green paste",
+"fx": [
+"dust",
+"ember"
+]
+},
+{
+"when": "Mahina 9",
+"ur": "نویں مہینے راولپنڈی کے ریڑھی والے جنگلی بوٹیوں کے مصالحے سے تکے بناتے ہیں۔",
+"prompt": "a street vendor in Rawalpindi dusting dark green herb powder over smoking chicken tikka on charcoal grill, vibrant night scene",
+"fx": [
+"boom",
+"fire",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "ایک انوکھا اور لذیذ ذائقہ جنم لیتا ہے، جو پرانے ذائقے سے مختلف ہے۔",
+"prompt": "excited foodies gathered around a street food stall holding fresh green-seasoned kebabs, warm golden illumination",
+"fx": [
+"light",
+"beat"
+]
+},
+{
+"when": "1 Saal Baad",
+"ur": "ایک سال بعد نمک کا ذائقہ واپس آتا ہے، مگر لوگ اسے مسترد کر دیتے ہیں۔",
+"prompt": "a salt shaker sitting untouched on a restaurant wooden counter, while people eat green herb dish in background",
+"fx": [
+"boom",
+"flash"
+]
+},
+{
+"when": "",
+"ur": "پاکستانی سٹریٹ فوڈ کی تاریخ ہمیشہ کے لیے تبدیل ہو چکی ہے۔",
+"prompt": "wide cinematic shot of a lively night food street in Pakistan decorated with lights, chefs cooking new herb recipes",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "انسان کو اصلی لذت نمک نہیں دیتی، بلکہ نئے ذائقے ڈھونڈنے کی کوشش دیتی ہے۔",
+"prompt": "an old Pakistani chef looking at a handful of dried wild mountain herbs with a deep thoughtful smile, dim indoor lighting",
+"fx": [
+"wind"
+]
+},
+{
+"when": "",
+"ur": "اگر کھانا اپنا ذائقہ کھو دے، تو تم کونسی نئی جڑی بوٹی آزماؤ گے؟",
+"prompt": "a young Pakistani man looking directly into the camera while holding a small bowl of aromatic green spices, moody lighting",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
