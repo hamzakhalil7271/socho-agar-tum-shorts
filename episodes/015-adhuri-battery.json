@@ -1,0 +1,146 @@
+{
+"id": "015-adhuri-battery",
+"title": "Agar Har Smartphone Hamesha Ke Liye Pachaas Fisad Par Ruk Jaye? 📱",
+"caption": "Digital duniya khatam, ab purani dosti laut rahi hai. Kya tum tayyar ho?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#digitalcollapse",
+"#landlines",
+"#urdu"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر تمہارا فون ہمیشہ پچاس فیصد پر ہی فریز ہو جائے؟",
+"prompt": "Close up of a modern smartphone screen showing a battery icon stuck at exactly 50 percent, dark background, cinematic lighting.",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن ہر موبائل کی سکرین پچاس فیصد پر جام ہو گئی ہے۔",
+"prompt": "A crowded Pakistani market street where people look at their phones in confusion, screens showing exactly fifty percent battery, afternoon sun.",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "انٹرنیٹ کے تمام رابطے ایک پل میں دم توڑ گئے ہیں۔",
+"prompt": "View of a massive server room with all lights turned off, dark and silent, dust motes in a beam of light.",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "پہلے ہفتے شہر کی خاموشی بے چینی میں بدلنے لگی ہے۔",
+"prompt": "A busy city road with stopped cars and people standing outside their vehicles, overcast sky, gloomy atmosphere.",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "آن لائن بینکنگ بند، اے ٹی ایم کے باہر لمبی قطاریں ہیں۔",
+"prompt": "Long line of worried people waiting outside a closed bank branch in a Pakistani urban area, daylight.",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "ایک مہینے بعد گھروں کے پرانے لینڈ لائن فون بج اٹھے۔",
+"prompt": "An old dusty rotary landline telephone ringing on a wooden table, sunlight hitting the dust, close up.",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "لوگ اب ایک دوسرے کے گھر کا راستہ ڈھونڈ رہے ہیں۔",
+"prompt": "A man with a paper map asking for directions from a local shopkeeper in a narrow street, daylight.",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "محلے کے چوک پر اب پھر سے محفلیں جمنے لگی ہیں۔",
+"prompt": "Group of men sitting on traditional charpai in a village square, chatting and drinking tea, warm sunlight.",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "خط لکھنے کا رواج دوبارہ زندہ ہو رہا ہے۔",
+"prompt": "A person writing a letter with a fountain pen on paper, focus on the hand and ink, cozy room lighting.",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "چھ ماہ بعد ڈیجیٹل دنیا کی یادیں دھندلا گئی ہیں۔",
+"prompt": "Discarded smartphones piled up in a corner of a room, partially covered by dust, soft moody lighting.",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "شہر میں اب صرف لوگوں کی آوازیں اور ہنسی گونجتی ہے۔",
+"prompt": "Wide shot of a bustling street with people talking and walking, no phones in sight, sunny day.",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Mahina 9",
+"ur": "نو ماہ بعد اچانک تمام فون ایک ساتھ روشن ہونے لگے۔",
+"prompt": "A room full of discarded phones lighting up simultaneously on a table at night.",
+"fx": [
+"boom",
+"flash"
+]
+},
+{
+"when": "",
+"ur": "سب کی سکرین پر صرف ایک لفظ لکھا ہے، واپسی۔",
+"prompt": "Close up of a single phone screen with the word 'Wapsi' in bold letters, dark mysterious background.",
+"fx": [
+"light"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد، اب کوئی بھی فون اٹھانے کو تیار نہیں۔",
+"prompt": "A person looking at a ringing phone on a desk and choosing to walk away, bright outdoor scene.",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "اصل زندگی تو اب شروع ہوئی ہے، پرسکون اور سادہ۔",
+"prompt": "A peaceful sunset over a Pakistani village, silhouettes of people walking together, golden hour.",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "کیا تم اس پرسکون قید کو قبول کرو گے یا آزادی ڈھونڈو گے؟",
+"prompt": "Close up of a face looking directly into the camera, thoughtful expression, soft natural lighting.",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
