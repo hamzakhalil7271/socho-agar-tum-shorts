@@ -1,0 +1,162 @@
+{
+"id": "016-gulabi-chai",
+"title": "Agar Chai Ki Patti Gulabi Aur Tarbooz Jaisi Ho Jaye? 🍉",
+"caption": "Socho agar Pakistan ki har chai ka zaiqa badal jaye. Kya tum yeh gulabi chai piyoge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#pakistan",
+"#chai",
+"#urdu"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر ابھی تمام چائے کی پتی چمکیلی گلابی ہو جائے اور تربوز جیسی لگے؟",
+"prompt": "a close up shot of a rustic clay cup being filled with bright pink tea, steam rising, colorful pink tea leaves in a glass jar nearby",
+"fx": [
+"flash",
+"beat"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن صبح کی دودھ پتی پیتے ہی لوگ پریشان ہو گئے۔",
+"prompt": "a confused Pakistani man sitting on a wooden bench at sunrise, holding a cup of pink tea with a shocked expression",
+"fx": [
+"boom",
+"beat"
+]
+},
+{
+"when": "Din 3",
+"ur": "ڈھابوں پر کڑک چائے کا کڑوا ذائقہ بالکل غائب ہو گیا۔",
+"prompt": "an outdoor street tea stall in Lahore, steam rising from a brass pot filled with glowing pink liquid, customers looking doubtful",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "دفاتر میں کام کرنے والے صبح کی سستی نہیں بھگا پا رہے۔",
+"prompt": "office workers sitting at wooden desks in a bright room, holding mugs of pink tea, looking sleepy and disappointed",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "لوگوں نے چائے میں بسکٹ ڈبونا بالکل بند کر دیا۔",
+"prompt": "close up of a hand dropping a bakery biscuit into pink liquid, the biscuit dissolving in unusual sweet pink froth",
+"fx": [
+"boom",
+"water"
+]
+},
+{
+"when": "",
+"ur": "ایک ہفتے میں گلی کے مشہور ڈھابے ویران ہونے لگے۔",
+"prompt": "an empty roadside tea stall with wooden chairs turned over, dusty street at dusk, one sad vendor sitting alone",
+"fx": [
+"wind",
+"crowd"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "باہر سے کالی پتی منگوانے کی قیمتیں اچانک بڑھ گئیں۔",
+"prompt": "a busy cargo port terminal with shipping containers, dock workers moving wooden boxes of imported tea leaves",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "ایک مہینے بعد گرمی بڑھی اور ایک لڑکے نے برف ملا دی۔",
+"prompt": "a young Pakistani boy pouring bright pink tea over crushed ice cubes in a clear glass bottle on a sunny patio",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "چمکیلا ٹھنڈا شربت گرمیوں کی تپش میں بہترین مشروب بن گیا۔",
+"prompt": "a bright summer street market in Karachi, tall clear glasses filled with sparkling iced pink drink and fresh mint leaves",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "تین مہینے میں ڈھابوں پر گرم کی جگہ برف والی چائے ملنے لگی۔",
+"prompt": "a lively street dhaba at night under warm lights, a vendor crushing ice into big metal containers filled with pink drink",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "کھیتوں میں گلابی پتیوں کی چنائی کا نیا موسم شروع ہوا۔",
+"prompt": "wide view of green tea gardens in Northern Pakistan, now covered with striking bright pink leaves, farmers harvesting into baskets",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "چھ مہینے بعد غیر ملکی کمپنیوں نے بوتلیں خریدنا شروع کیں۔",
+"prompt": "a modern glass bottling factory floor, thousands of clear bottles filled with vibrant pink iced drink moving on a conveyor belt",
+"fx": [
+"light"
+]
+},
+{
+"when": "1 Saal",
+"ur": "دنیا بھر میں اس کا نام پاکستانی پنک ڈرنک پڑ گیا۔",
+"prompt": "a stylish cafe in Europe, diverse people enjoying bright pink iced beverages in tall glasses on a sunny terrace",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "ایک سال بعد پتی دوبارہ اپنی پرانی سبز حالت میں لوٹ آئی۔",
+"prompt": "close up of tea plant leaves transitioning slowly from bright pink back to deep dark green, soft morning sunlight",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "لیکن دنیا اب بھی اسی پنک شربت کی مانگ کر رہی ہے۔",
+"prompt": "a crowded supermarket aisle abroad, shoppers looking at empty store shelves searching for pink glass bottles",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "بعض اوقات ایک غیر متوقع تبدیلی نیا راستہ کھول دیتی ہے۔",
+"prompt": "an old Pakistani tea vendor looking thoughtfully at a clear glass resting on a wooden table at sunset, warm soft glow",
+"fx": [
+"light",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "اگر تمہیں یہ گلابی ٹھنڈی چائے ملے، تو کیا تم پیو گے؟",
+"prompt": "a young Pakistani girl holding out a tall ice cold glass of sparkling pink drink toward the camera, smiling outdoor",
+"fx": [
+"beat",
+"light"
+]
+}
+],
+"by": "gemini"
+}
