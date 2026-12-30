@@ -1,0 +1,158 @@
+{
+"id": "017-khamosh-shehar",
+"title": "Agar 5 Meter Se Door Awaaz Na Jaye? 🔇",
+"caption": "Socho agar baahir aawaz sirf paanch meter tak jaye. Kya hamare shor se bhare sheher khamosh ho jayenge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#urdu",
+"#pakistan",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "آپ ہر شام ٹریفک میں ہارن بجاتے ہیں کہ سڑک صاف ہو جائے؟",
+"prompt": "a young Pakistani man on a motorbike in a busy evening traffic jam pressing the horn button on handlebars",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Din 1",
+"ur": "کل سے پانچ میٹر دور کھڑا بندہ آپ کی چیخ بھی نہیں سن سکے گا۔",
+"prompt": "a man shouting loudly on a crowded sidewalk while another man six meters away walks peacefully without turning",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "سڑکوں پر گاڑیاں ایک دوسرے سے ٹکرانے لگیں کیونکہ ہارن کی آواز ختم ہو گئی۔",
+"prompt": "two yellow rickshaws slightly bumped into each other at a dusty urban crossroad with confused drivers gesturing",
+"fx": [
+"shake"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "ایمبولینس کا سائرن دو گاڑیوں کے فاصلے کے بعد خاموش ہو جاتا ہے۔",
+"prompt": "a modern white ambulance stuck behind three cars on a city road with flashing red lights in quiet evening glow",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "سیکیورٹی گارڈز اور پولیس اب سرخ ٹارچ سے اشارے کرتے ہیں۔",
+"prompt": "a Pakistani traffic policeman standing on a wooden box at night holding a bright red flashlight pointing at cars",
+"fx": [
+"light"
+]
+},
+{
+"when": "Hafta 3",
+"ur": "کرکٹ گراؤنڈ میں تماشائیوں کا شور میدان کے وسط تک نہیں پہنچتا۔",
+"prompt": "a dusty cricket pitch with players running while spectators in the stands clap silently in the distance",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "تعمیراتی جگہوں پر مزدور اب اشاروں سے بات کرنے لگے ہیں۔",
+"prompt": "a busy construction site where a worker on a high bamboo scaffold waves large orange gloves to a crane operator below",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "ماں اپنے بچے کو گلی سے بلانے کے لیے کھڑکی سے کپڑا ہلاتی ہے۔",
+"prompt": "a mother looking out of a traditional wooden balcony waving a white cloth to a young boy playing in the alley below",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "سبزی فروشوں نے آوازیں لگانے کی بجائے رنگ برنگے بورڈ اٹھا لیے۔",
+"prompt": "a street fruit vendor standing by his cart holding up a colorful painted wooden board beside fresh fruits",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "بازار اب صرف ٹارچ اور ہاتھ کے اشاروں سے چلتے ہیں۔",
+"prompt": "a crowded outdoor market at night full of shoppers pointing small glowing flashlights towards stall items",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "لوگوں نے اشاروں کی ایک پوری نئی زبان بنا لی۔",
+"prompt": "two shopkeepers standing across a narrow bazaar alley communicating with rapid expressive hand movements",
+"fx": [
+"beat"
+]
+},
+{
+"when": "",
+"ur": "ڈیزل بسوں کا شور پانچ میٹر کے بعد بالکل غائب ہو جاتا ہے۔",
+"prompt": "a big green diesel bus driving on an empty open road seen from twenty meters distance surrounded by absolute quiet",
+"fx": [
+"dust"
+]
+},
+{
+"when": "",
+"ur": "شہر میں پہلی بار چڑیا کی آواز بس کے انجن سے زیادہ تیز لگتی ہے۔",
+"prompt": "extreme close up of a small brownish bird singing on a black overhead wire in a city at golden hour",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "ہمارے پرشور اور شاندار شہر ایک عجیب سکون میں ڈوب گئے۔",
+"prompt": "a wide elevated view of a crowded city at twilight with soft street lights turned on and smooth quiet traffic movement",
+"fx": [
+"wind"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد آواز لوٹی، تو لوگ اپنے ہی شور سے ڈر گئے۔",
+"prompt": "a man standing on a sunny street suddenly holding his ears with his hands as bright daylight surrounds him",
+"fx": [
+"boom",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "ہم نے شور کو زندگی سمجھ لیا تھا، جبکہ خاموشی بھی ایک نعمت تھی۔",
+"prompt": "an elderly Pakistani man standing calmly on a rooftop at dawn looking over the serene morning skyline",
+"fx": [
+"beat",
+"light"
+]
+},
+{
+"when": "",
+"ur": "کیا آپ اپنے شہر کو چند دن کے لیے خاموش دیکھنا چاہیں گے؟",
+"prompt": "an empty misty street in early morning with soft glowing street lanterns and golden sunrise light hitting the road",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
