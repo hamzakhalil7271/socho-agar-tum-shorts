@@ -1,0 +1,143 @@
+{
+"id": "018-ultaa-gravity",
+"title": "Agar Zameen Ki Kashish Ulat Jaye? 🌌",
+"caption": "Socho agar har cheez niche girne ke bajaye upar udne lage. Tum kahan pakro ge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#gravity",
+"#science",
+"#urdu"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر زمین کی کششِ ثقل پلٹ جائے اور سب کچھ اوپر گرنے لگے؟",
+"prompt": "a group of people in a Lahore street looking up in shock as cars and debris slowly lift off the ground towards the sky",
+"fx": [
+"boom",
+"wind",
+"dust"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن گھروں کے تمام فرنیچر چھت سے جا ٹکرائے۔",
+"prompt": "an interior of a Pakistani living room with chairs, tables and lamps stuck to the ceiling, curtains hanging upwards",
+"fx": [
+"boom",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "درخت اپنی جڑوں سے اکھڑ کر آسمان کی طرف تیرنے لگے۔",
+"prompt": "a park with trees floating up into the blue sky, dirt falling from roots, people hiding under solid stone benches",
+"fx": [
+"dust",
+"wind"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "ہفتہ بھر میں سمندروں کا پانی خلا میں اڑنے لگا۔",
+"prompt": "massive sheets of seawater rising in columns from the Arabian Sea, disappearing into the clouds, bright clear daylight",
+"fx": [
+"boom",
+"water"
+]
+},
+{
+"when": "",
+"ur": "بادل اب زمین کے اوپر نہیں بلکہ خلا کی جانب اڑ گئے۔",
+"prompt": "a view from a high mountain looking up at clouds drifting away into the deep blue sky towards space",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "لوگوں نے رسیوں سے خود کو زمین کے ساتھ باندھ لیا۔",
+"prompt": "Pakistani family tied with thick ropes to heavy metal rings bolted into a concrete patio, looking anxious",
+"fx": [
+"wind"
+]
+},
+{
+"when": "",
+"ur": "پرندے فضا میں توازن برقرار رکھنے کی کوشش میں تھک گئے۔",
+"prompt": "birds struggling to maintain flight in a chaotic sky, wings flapping hard against the reverse gravity",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "گاڑیاں اب سڑکوں پر نہیں، عمارتوں کی چھتوں سے چپک گئیں۔",
+"prompt": "a city skyline viewed from above where cars are stuck to the roofs of skyscrapers, wheels spinning in the air",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "ہر شخص نے اپنے جوتوں کے نیچے لوہے کی پلیٹیں لگائیں۔",
+"prompt": "a close-up of feet with metal soles walking on a magnetic ceiling plate, sparks flying as they step",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "اب ہم چھتوں کو فرش اور زمین کو آسمان سمجھتے ہیں۔",
+"prompt": "people walking comfortably on the underside of a giant steel canopy stretched over a bazaar, sky beneath them",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "شہروں کے نقشے الٹ گئے، اوپر کا راستہ ہی راستہ ہے۔",
+"prompt": "an inverted city map showing pathways on ceilings, neon lights glowing in the dim light of the underside",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 9",
+"ur": "زندگی اس عجیب دنیا میں معمول پر آنا شروع ہوئی۔",
+"prompt": "a marketplace suspended under a massive bridge, merchants selling fruit from stalls bolted to the underside",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "سب سے بڑا خوف یہ ہے کہ رسیاں ٹوٹ نہ جائیں۔",
+"prompt": "a child looking at a fraying rope attached to their waist, nervous expression, vast open blue sky underneath",
+"fx": [
+"wind"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد، ہم نے فضا کے نیچے شہر بسا لیے۔",
+"prompt": "wide shot of inverted cities hanging from massive floating platforms, people walking on the underside, serene",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "اب گریویٹی واپس آئی تو کیا ہم دوبارہ نیچے گریں گے؟",
+"prompt": "a person standing on the edge of a floating city platform looking down at the distant earth, thoughtful look",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
