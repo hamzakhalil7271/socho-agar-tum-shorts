@@ -1,0 +1,161 @@
+{
+"id": "020-plastic-paani",
+"title": "Agar Karachi Ka Saara Plastic Paani Ban Jaye? 🌧️",
+"caption": "Karachi ki barish mein saara plastic achanak pighal gaya. Kya hum aisi zindagi ke liye tayyar hain?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#karachi",
+"#urdu",
+"#rain"
+],
+"scenes": [
+{
+"when": "",
+"ur": "ایک لمحہ پہلے ہاتھ میں بھرا شاپر تھا، اور اگلے ہی پل وہ پانی بن گیا۔",
+"prompt": "close-up of human hands dropping groceries as a transparent shopping bag dissolves into thin air in light morning drizzle",
+"fx": [
+"rain",
+"flash"
+]
+},
+{
+"when": "1 Minute",
+"ur": "صبح کی ہلکی بارش برستے ہی، ہزاروں خریداروں کے پلاسٹک تھیلے برف کی طرح پگھل گئے۔",
+"prompt": "wide shot of a crowded Karachi street market in soft morning rain, hundreds of shopping bags liquefying and dropping produce",
+"fx": [
+"boom",
+"rain",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "بھیڑ بھرے بازار کی سڑک پر سرخ ٹماٹر اور مچھلیاں ادھر ادھر لڑھکنے لگے۔",
+"prompt": "low angle shot of fresh red tomatoes and raw fish tumbling across wet asphalt road between parked rickshaws",
+"fx": [
+"water"
+]
+},
+{
+"when": "10 Minute",
+"ur": "پارکنگ میں کھڑی موٹر سائیکلوں کے پلاسٹک پرزے بھی چپچپا پانی بن کر ٹپکنے لگے۔",
+"prompt": "medium shot of parked motorbikes along a city pavement, colored plastic side panels melting into liquid puddles",
+"fx": [
+"boom",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "گھبرائے ہوئے دکاندار اپنا قیمتی سودا بچانے کے لیے پرانی لوہے کی چادریں ڈھونڈنے لگے۔",
+"prompt": "over the shoulder view of an elderly Pakistani shopkeeper frantically covering loose grains with a large metal tray",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "1 Ghanta",
+"ur": "حیرت انگیز طور پر، دہائیوں سے بند پڑے گندے نالے یکدم شور مچا کر بہنے لگے۔",
+"prompt": "wide establishing shot of a massive concrete urban drainage canal suddenly gushing with rapid dark water",
+"fx": [
+"boom",
+"water"
+]
+},
+{
+"when": "",
+"ur": "سیوریج کے پائپوں میں پھنسا تمام پرانا کچرا مائع بن کر سمندر میں جا گرا۔",
+"prompt": "eye-level shot of an open sewer outlet under a highway bridge, clogged waste liquefying and rushing away rapidly",
+"fx": [
+"water",
+"thunder"
+]
+},
+{
+"when": "Din 1",
+"ur": "شہر کی تمام بڑی شاہراہوں پر برساتی سیلاب کا گندا پانی خودبخود غائب ہو گیا۔",
+"prompt": "aerial view of wide Karachi avenues drying completely under soft sunlight, roads clear without any puddles",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "تاریخ میں پہلی بار کلفٹن اور صدر کے نالے شیشے کی طرح چمک اٹھے۔",
+"prompt": "close-up low angle view of an open stone storm drain beside a sidewalk, flowing with surprisingly clear water",
+"fx": [
+"water"
+]
+},
+{
+"when": "Din 3",
+"ur": "لیکن اب روزمرہ کا سودا سلف خریدنا اور بیچنا سب سے بڑی مصیبت بن گیا۔",
+"prompt": "medium shot inside a busy grocery shop, merchants struggling to hand loose lentils and sugar onto flat scales",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "دودھ اور گھی کی تھیلیاں پگھلنے سے گوداموں کا سارا فرش سفید کیچڑ بن گیا۔",
+"prompt": "wide shot of a wholesale warehouse interior, liquid dairy and oil pooled across the rough concrete floor",
+"fx": [
+"shake"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "کاریگروں نے کباڑ خانوں سے لکڑی کے پرانے صندوق اور ٹوکریاں نکالنا شروع کر دیں۔",
+"prompt": "close-up of a carpenter wiping thick dust off an antique rustic wooden fruit crate in a dimly lit workshop",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "ہر گاہک کے کندھے پر اب بھورے پٹسن کا موٹا اور وزنی تھیلا دکھائی دیتا ہے۔",
+"prompt": "medium side view of Pakistani shoppers walking down an alley carrying heavy rough jute burlap sacks over their shoulders",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "شہر کے شاپنگ مال اب صدیوں پرانے لکڑی کے روایتی دیہاتی بازار لگتے ہیں۔",
+"prompt": "wide interior view of a modern retail shop completely rearranged with stacked wooden boxes and woven wicker baskets",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "اب آسمان پر بادل آتے ہیں تو کسی کو ڈوبنے کا خوف محسوس نہیں ہوتا۔",
+"prompt": "low angle view of dramatic monsoon clouds gathering over city rooftops, people standing outdoors watching calmly",
+"fx": [
+"rain",
+"thunder"
+]
+},
+{
+"when": "",
+"ur": "گندگی سے نجات پانے کی قیمت ہمیں پرانے طرز زندگی سے ادا کرنی پڑی۔",
+"prompt": "cinematic medium shot of an older vendor resting against a wooden crate, gazing thoughtfully into the rain",
+"fx": [
+"beat"
+]
+},
+{
+"when": "",
+"ur": "کیا تم ہر بار خریداری کے لیے پٹسن کی بوری اٹھا سکتے ہو؟",
+"prompt": "intimate close-up of a single coarse brown jute sack resting quietly on a damp wooden market bench at dusk",
+"fx": [
+"wind"
+]
+}
+],
+"by": "gemini"
+}
