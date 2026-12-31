@@ -1,0 +1,158 @@
+{
+"id": "019-rang-gayab",
+"title": "Agar Duniya Ke Tamam Rang Gaayab Ho Jayen To Kya Hoga? ⬛",
+"caption": "Socho agar duniya se sare rang khatam ho jayen. Aap kis cheez ko sab se zyaada miss karenge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#rang",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "کیا ہوگا اگر ایک ہی لمحے میں زمین کے تمام رنگ ختم ہو جائیں؟",
+"prompt": "split screen visual, left side vibrant colorful red apple on wooden table, right side completely monochromatic grey version of the same scene, close up dramatic studio lighting",
+"fx": [
+"boom",
+"flash"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن سگنل کی سرخ اور سبز بتی میں فرق ختم ہو گیا۔",
+"prompt": "wide angle shot of a busy Lahore street intersection with stopped cars and auto rickshaws, grey traffic light overhead displaying faint identical grey bulbs, hazy atmosphere",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "لوگ منڈی میں پکے اور کچے پھلوں کی پہچان بھول گئے۔",
+"prompt": "medium shot of a Pakistani fruit vendor sitting behind crates of bananas and mangoes all shaded in uniform light grey tone, confused expression on vendor face",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Din 3",
+"ur": "تیسرے دن زہریلی دواؤں اور عام شربت کی بوتلیں ایک جیسی دیکھیں۔",
+"prompt": "close up shot of two glass medicine bottles on a white kitchen counter, both liquids appearing identical shade of dark grey, sunlight reflecting off glass",
+"fx": [
+"boom",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "پرندے اور تتلیاں اپنے ساتھیوں کو پہچاننے سے قاصر ہو گئے۔",
+"prompt": "telephoto lens view of two grey peacocks standing in a dry field, feathers detailed with intricate patterns but completely grayscale",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "ایک ہفتے بعد فیشن انڈسٹری اور کپڑوں کی دکانیں ویران ہو گئیں۔",
+"prompt": "wide interior shot of a boutique clothing store in Karachi, racks of fancy dresses all rendering in various shades of grey, empty store aisles",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "بجلی کی تاروں کے رنگ بدلنے سے مرمت میں مشکلات بڑھ گئیں۔",
+"prompt": "close up hands of an electrician holding two electrical wires that look visually identical in shade, shadow on dusty wall",
+"fx": [
+"flash",
+"dust"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "ایک مہینے بعد پینٹنگز اور مصوری کے شاہکار صرف سایہ بن گئے۔",
+"prompt": "camera looking over the shoulder of an artist standing in a gallery filled with monochrome grey canvas art, soft natural daylight",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "سمندر کا پانی اور آسمان ایک ہی گہرے سرمئی رنگ میں ڈھل گئے۔",
+"prompt": "low angle view of waves lapping on a sandy beach, horizon seamlessly blending grey ocean into grey clouds without contrast line",
+"fx": [
+"water",
+"wind"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "تین مہینے بعد انسانی ذہن گرے رنگ کی خاموشی کا عادی ہونے لگا۔",
+"prompt": "medium shot of a young Pakistani woman sitting by a window staring out at grey trees and grey street, calm peaceful expression",
+"fx": [
+"boom",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "رنگوں کی غیر موجودگی نے انسانوں کو چھونے کے احساس کی طرف موڑ دیا۔",
+"prompt": "extreme close up of fingers gently touching textured woven jute fabric on a wooden table, warm soft lighting",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "چھ مہینے بعد خوبصورتی کپڑے کے رنگ سے نہیں، ریشم کی نرمی سے ناپی جاتی۔",
+"prompt": "medium shot of a woman feeling smooth grey silk fabric in a market stall with her eyes closed, peaceful mood",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "اب کھلنڈرا پن اور خوشی نرم ریت اور مائل ساخت سے منسوب ہوئی۔",
+"prompt": "child running hands through soft white beach sand, close up shot, sunlight highlighting texture particles",
+"fx": [
+"dust"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد لوگوں نے کھردرے پتھر کو غصہ اور ہموار لکڑی کو پیار کا نام دیا۔",
+"prompt": "two hands on a table, one holding a rough jagged stone, the other resting on polished smooth wood grain",
+"fx": [
+"boom",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "جذبات رنگوں کی قید سے آزاد ہو کر لمس کا حصہ بن گئے۔",
+"prompt": "side profile of two Pakistani friends hugging tightly outdoors, textured wool sweaters visible in high contrast grey",
+"fx": [
+"wind"
+]
+},
+{
+"when": "",
+"ur": "شاید رنگ صرف نظر کا دھوکہ تھے، اصل احساس تو چھونے میں تھا۔",
+"prompt": "high angle artistic shot of raindrops falling into a bowl of water held by weathered hands, monochrome grey aesthetic",
+"fx": [
+"water",
+"beat"
+]
+},
+{
+"when": "",
+"ur": "اگر رنگ واپس آ جائیں، تو کیا تم ساخت کا یہ احساس بھولنا چاہو گے؟",
+"prompt": "eye-level shot of a young Pakistani man looking directly into camera with intense thoughtful gaze, sitting in a monochrome grey room",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
