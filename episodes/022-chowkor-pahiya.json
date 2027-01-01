@@ -1,0 +1,153 @@
+{
+"id": "022-chowkor-pahiya",
+"title": "Agar Pakistan Ke Tamam Pahiye Chokor Ho Jayein? 🛞",
+"caption": "Socho agar gariyon ke pahiye square blocks ban jayein. Tum daftar kaise jaoge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#pakistan",
+"#transport",
+"#urdu"
+],
+"scenes": [
+{
+"when": "",
+"ur": "کیا ہوگا اگر پاکستان کی ہر گاڑی کا گول پہیہ اچانک ایک چوکور بلاک بن جائے؟",
+"prompt": "a close up of a modern car wheel instantly turning into a solid square steel block on a dusty asphalt road in Lahore, low angle shot",
+"fx": [
+"flash",
+"shake"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن موٹر وے پر چلتی تمام گاڑیاں خوفناک جھٹکے کے ساتھ وہیں رک گئیں۔",
+"prompt": "wide drone shot of hundreds of cars stuck suddenly on a multi-lane highway in Pakistan, drivers stepping out in confusion under bright daylight",
+"fx": [
+"boom",
+"shake"
+]
+},
+{
+"when": "Din 3",
+"ur": "گاڑیوں کے طاقتور انجن بھی چوکور پہیوں کو ایک انچ آگے نہیں ہلا سکے۔",
+"prompt": "side view of a truck driver stepping on gas pedal inside cab, smoke coming out of exhaust while square wheels remain frozen on road",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Din 4",
+"ur": "تین دن بعد شاہراہوں پر لاکھوں گاڑیاں لاوارث چھوڑ کر لوگ پیدل چلے۔",
+"prompt": "long line of Pakistani commuters carrying backpacks walking past thousands of abandoned cars parked endlessly on a wide highway at sunset",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "دور دراز سے شہروں کو تازہ سبزی اور دودھ کی فراہمی بند ہوئی۔",
+"prompt": "empty wooden crates stacked in an empty vegetable market in Karachi, worried shopkeepers sitting on floor, morning soft light",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "ایک ہفتے بعد لوہاروں نے سامان کے لیے لکڑی کے بڑے تختے بنائے۔",
+"prompt": "a village blacksmith hammering thick wooden sled runners on a hot anvil, sparks flying in a rustic open air workshop",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "اب گدھے اور خچر ان وزنی لکڑی کے تختوں کو کھینچتے ہیں۔",
+"prompt": "two domestic donkeys pulling a heavy wooden sled laden with sacks of grain along a rural dirt road, medium shot",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Hafta 3",
+"ur": "تین ہفتے بعد لوگوں نے سڑکوں پر رگڑ کم کرنے کے لیے تیل ڈال دیا۔",
+"prompt": "young men pouring dark oil onto asphalt road from large metal cans, road shining wet under afternoon sun",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "شاہراہ پاکستان اب دنیا کا سب سے بڑا سلائیڈنگ ٹریک بن چکی ہے۔",
+"prompt": "high angle shot of long wooden sleds sliding smoothly on greased highway, pulled by cattle with people sitting on them like traditional transport",
+"fx": [
+"crowd",
+"wind"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "تین ماہ بعد زہریلا دھواں ختم ہونے سے ہوا بالکل صاف ہو گئی۔",
+"prompt": "crisp clear blue sky over Islamabad city skyline with green hills in background, zero smog, breathtaking view",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "ایک گھنٹے کا مختصر سفر طے کرنے میں اب پورا دن لگتا ہے۔",
+"prompt": "a Pakistani family riding a slow moving wooden sled along a tree-lined avenue, golden evening sun casting long shadows",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "چھ ماہ بعد شدید گرمی سے سڑکوں پر ڈالی گریس خشک ہو گئی۔",
+"prompt": "hot summer haze over cracked asphalt road where old grease has dried into thick black crust, extreme close up",
+"fx": [
+"boom",
+"ember"
+]
+},
+{
+"when": "",
+"ur": "مگر مسلسل رگڑ نے چوکور پہیوں کے تیز کونے گھسا دیے۔",
+"prompt": "close up of a solid metal square block wheel sliding on rough ground, its sharp corners grinding away into rounded edges with flying dust",
+"fx": [
+"shake",
+"dust"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد وہ بلاکس دوبارہ گول ہو کر گھومنے لگے۔",
+"prompt": "a vehicle wheel that has rubbed into a rough cylinder slowly beginning to roll again on dusty road, dynamic side shot",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "اس خاموش سال نے سکھایا کہ بے مقصد تیزی سے زیادہ سکون اہم ہے۔",
+"prompt": "a quiet village street in Punjab at dusk, elders drinking tea on charpai beds under lantern light, peaceful atmosphere",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "اگر کل اپ کی گاڑی رک جائے، تو اپ کہاں جائیں گے؟",
+"prompt": "a young Pakistani traveler standing at the edge of a scenic highway at dawn looking at the horizon, back view",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
