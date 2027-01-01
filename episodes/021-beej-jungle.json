@@ -1,0 +1,150 @@
+{
+"id": "021-beej-jungle",
+"title": "Agar Beej Phenkte Hi 60 Seconds Mein Darakht Ban Jaye? 🌳",
+"caption": "Socho agar sarak par phenki hui guthli foran jungle ban jaye. Tum is shehar mein kaise rahoge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#forestcity",
+"#urdu",
+"#nature"
+],
+"scenes": [
+{
+"when": "",
+"ur": "کیا ہوگا اگر پھل کی گٹھلی پھینکتے ہی ساٹھ سیکنڈ کی الٹی گنتی شروع ہو جائے؟",
+"prompt": "extreme close-up of a mango seed hitting cracked black asphalt on a bustling Pakistani street, low angle shot, bright harsh afternoon sunlight",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Minute 1",
+"ur": "سڑک پر آم کی گٹھلی گری اور اگلے ہی لمحے تارکول کانپنے لگا۔",
+"prompt": "wide angle shot of asphalt bursting open as a massive green stalk breaks through the street surface, dust flying into the air, daylight",
+"fx": [
+"boom",
+"shake",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "ساٹھ سیکنڈ ختم ہوتے ہی تیس فٹ اونچا درخت گاڑیاں اچھال کر باہر نکلا۔",
+"prompt": "a gigantic thirty foot mango tree towering over overturned rickshaws and modern city cars, shattered road chunks around the trunk, midday sun",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Din 2",
+"ur": "جگہ جگہ لاپرواہی سے گرنے والے بیج شہر میں دھماکے سے اگنے لگے۔",
+"prompt": "street level view of an urban intersection in Lahore completely crowded by dozens of massive rapid growing trees, bewildered pedestrians staring up",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "موٹی جڑوں نے زمین کے اندر پانی اور گیس کے پائپ چیر دیے۔",
+"prompt": "cross-section perspective underground showing thick wooden tree roots crushing metal utility pipes and cables in dark soil",
+"fx": [
+"shake"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "تمام سڑکیں بند ہو گئیں اور گاڑیاں ہمیشہ کے لیے درختوں کے بیچ پھنس گئیں۔",
+"prompt": "overhead drone shot of an urban highway entirely swallowed by dense tree trunks and foliage, colorful Pakistani buses trapped between thick barks",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "راستوں پر پھل کھانا جرم بن گیا، بازاروں میں سیب اور آڑو ضبط ہونے لگے۔",
+"prompt": "municipal officers in uniform confiscating wooden crates of apples and peaches in an outdoor market stall, concerned vendors watching",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "سیمنٹ کے شہر پر ہریالی چھا گئی اور جنگلی جانور گلیوں میں گھومنے لگے۔",
+"prompt": "wild monkeys and exotic birds perched on traffic signals and apartment balconies overgrown with wild creeping vines, soft morning mist",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "لوگوں نے سڑکیں چھوڑ کر فلیٹوں کی بالکونیوں کے درمیان رسے کے پل باندھ لیے۔",
+"prompt": "Pakistani residents walking carefully across thick rope bridges stretched between high-rise brick apartment buildings above the forest canopy, golden hour",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Mahina 4",
+"ur": "درختوں کی جڑیں گھروں کے اندر فرش توڑ کر بیٹھک میں نکل آئیں۔",
+"prompt": "interior of a modern living room where thick living tree roots have shattered the tiled floor, wooden branches curling around furniture",
+"fx": [
+"boom",
+"shake"
+]
+},
+{
+"when": "",
+"ur": "اب صبح کا پہلا کام کلہاڑی سے کمرے کی شاخیں کاٹنا بن چکا ہے۔",
+"prompt": "a Pakistani father in shalwar kameez using an axe to prune leafy tree branches growing through his bedroom floor, morning window light",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Mahina 8",
+"ur": "شہر سے سارا دھواں اور تپش مٹ گئی، ہوا ٹھنڈی اور تروتازہ ہو گئی۔",
+"prompt": "panoramic view of a metropolis completely veiled in a rich green roof of giant leaves, crisp clean air, sunbeams filtering through mist",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "نیچے سڑکوں پر مستقل اندھیرا چھا گیا، پوری زندگی اب چھتوں پر منتقل ہو گئی۔",
+"prompt": "looking down from a rooftop into the dark gloomy forest floor where asphalt used to be, glowing lanterns hanging on high canopy branches",
+"fx": [
+"light"
+]
+},
+{
+"when": "1 Saal",
+"ur": "شہر گھنا جنگل بن چکا تھا، جہاں سڑکوں کے شور کے بجائے طوطے اڑتے تھے۔",
+"prompt": "hundreds of green parrots swooping in flight over the transformed rooftop city connected by wooden walkways and hanging bridges, sunset glow",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "انسان نے صدیوں سے کنکریٹ بچھایا تھا، قدرت نے ساٹھ سیکنڈ میں واپس لے لیا۔",
+"prompt": "silhouette of an old man standing quietly on a wooden rooftop platform looking out at the endless tree canopy, contemplative mood",
+"fx": [
+"wind"
+]
+},
+{
+"when": "",
+"ur": "کیا تم زمین سے سو فٹ اوپر رسے کے پلوں پر زندگی گزار پاؤ گے؟",
+"prompt": "a young Pakistani woman standing on a suspended rope bridge high above the green forest city looking directly into the camera, gentle breeze",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
