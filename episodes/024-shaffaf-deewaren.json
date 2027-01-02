@@ -1,0 +1,160 @@
+{
+"id": "024-shaffaf-deewaren",
+"title": "Agar Pakistan Ki Tamam Deewarein Sheesha Ban Jayein? 🧱",
+"caption": "Socho agar saare ghar shafaf ho jayein. Tum apne ghar ko kaise chhupao ge?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#pakistan",
+"#urdu",
+"#imagination"
+],
+"scenes": [
+{
+"when": "",
+"ur": "کیا ہو اگر تمہارے گھر کی پکی اینٹوں کی دیواریں اچانک شیشے کی طرح شفاف ہو جائیں؟",
+"prompt": "a wide shot of a traditional brick house street in Lahore where all concrete and brick walls are completely transparent clear crystal, internal furniture visible from street, evening warm lighting",
+"fx": [
+"flash"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے دن رات کو کمرے کے اندر سے گلی کے سارے چراغ صاف نظر آنے لگے۔",
+"prompt": "view from inside a living room through transparent glass-brick walls showing street lamps shining outside at night, indoor shadow",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "لوگوں نے چھو کر دیکھا، اینٹیں اور سیمنٹ مضبوط تھے لیکن شیشے جیسے شفاف۔",
+"prompt": "close up of a Pakistani man touching a solid smooth transparent brick wall, seeing the street outside through his living room wall, wide eyed surprise",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Din 3",
+"ur": "تیسرے دن کپڑوں کی الماری اور برتن گلی میں چلتے لوگوں کو دکھائی دینے لگے۔",
+"prompt": "view from a narrow Pakistani alley looking into house interiors through see-through walls, wooden cupboards and kitchen utensils visible",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "ہر کوئی پردے ڈھونڈنے نکلا، لیکن بازاروں میں کپڑا منٹوں میں ختم ہو گیا۔",
+"prompt": "busy cloth market street with empty shop shelves, Pakistani crowd searching for fabric, sunlight",
+"fx": [
+"crowd",
+"dust"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "پہلے ہفتے محلے کی خواتین نے پرانی چادریں اور رلیاں مل کر سینا شروع کر دیا۔",
+"prompt": "group of Pakistani women sitting in a courtyard stitching colorful patchwork quilts and traditional ralli fabrics together, bright afternoon light",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "چھتوں سے دیواروں تک سرخ، پیلی اور نیلی چادریں لٹکا دی گئیں۔",
+"prompt": "interior of a house draped in vibrant red, yellow, and blue patterned shawls hanging along transparent walls, soft warm sunlight filtering through cloth",
+"fx": [
+"wind"
+]
+},
+{
+"when": "Hafta 3",
+"ur": "تیسرے ہفتے تک ہر کمرے کے اندر کپڑوں کے خوبصورت خیمے بن چکے تھے۔",
+"prompt": "cozy room interior draped in layered embroidered chadors forming a pavilion structure inside glass walls, oil lamps glowing",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "رات کو جب اندر بلب جلتا، تو پورا گھر روشنی کا فانوس بن جاتا۔",
+"prompt": "exterior night view of a neighborhood of glass houses, glowing from within like colorful fabric lanterns made of red and gold chadors",
+"fx": [
+"ember",
+"light"
+]
+},
+{
+"when": "Mahina 2",
+"ur": "دوسرے مہینے باہر سے گزرتے لوگ شیشے کے آر پار کپڑوں کے خوبصورت نقش دیکھتے۔",
+"prompt": "a pedestrian walking down a street at dusk looking at glowing stained-glass effect fabric patterns inside transparent home walls",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "ہمسایوں نے ایک دوسرے کے گھر کے رنگ دیکھ کر نئے دھاگے تحفے میں دیے۔",
+"prompt": "two Pakistani neighbor women exchanging colorful threads and fabric over a low wall outdoors, smiling",
+"fx": [
+"light"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "چھٹے مہینے بند دیواروں کا خوف ختم ہوا، اور محلے کے بچے ساتھ مل کر کھیلنے لگے۔",
+"prompt": "children playing happily in a glowing alleyway between houses draped in colorful fabrics, warm sunset glow",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "رات کی تنہائی اب خوفناک نہیں رہی، بلکہ شیشے کے پار مسکراہٹیں ملتی تھیں۔",
+"prompt": "a woman inside a fabric-draped glass home waving warmly through the glowing curtain shadow to a neighbor across the street at night",
+"fx": [
+"beat"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد جب اینٹیں دوبارہ غیر شفاف اور سرخ ہو گئیں، لوگ اداس ہو گئے۔",
+"prompt": "a transparent glass brick wall slowly turning opaque red brick again, glowing light dimming, morning sunlight",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "اب دوبارہ تاریک اور بند دیواروں کے پیچھے رہنا کسی کو پسند نہیں آیا۔",
+"prompt": "a man sitting in a dim traditional brick room looking at the solid wall, longing expression",
+"fx": [
+"wind"
+]
+},
+{
+"when": "",
+"ur": "ہم نے اینٹوں سے مکان بنائے تھے، مگر اصلی خوبصورتی رشتوں اور رنگوں میں تھی۔",
+"prompt": "beautiful embroidered traditional fabrics lying over a wooden table in a sunlit courtyard, cinematic close-up",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "اگر تمہاری دیواریں شیشہ بن جائیں، تو تم اپنے گھر کو کس رنگ سے سجاؤ گے؟",
+"prompt": "cinematic shot of a Pakistani house courtyard decorated with glowing colorful hanging textiles under starry night sky, looking at camera",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
