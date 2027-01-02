@@ -1,0 +1,156 @@
+{
+"id": "023-hawa-band",
+"title": "Agar 1 Saal Tak Hawa Bilkul Na Chale? 🍃",
+"caption": "Socho agar poore mulk mein hawa ka ek jhonka bhi na aaye. Kese badlegi humari zindagi?",
+"hashtags": [
+"#sochoagartum",
+"#whatif",
+"#pakistan",
+"#urdu",
+"#shorts"
+],
+"scenes": [
+{
+"when": "",
+"ur": "سوچو اگر پورے ایک سال کے لیے دنیا میں ہوا چلنا بالکل بند ہو جائے؟",
+"prompt": "a wide angle shot of a rooftop in Lahore with colorful kites sitting motionless on the floor under a pale stagnant sky, wide view",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Din 1",
+"ur": "پہلے ہی دن لاہور کے آسمان سے تمام پتنگیں ہوا کے بغیر نیچے آ گئیں۔",
+"prompt": "brightly colored paper kites falling straight down vertically onto a narrow alley in an old Pakistani city",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "گھروں کی چھتوں پر دھوئے ہوئے کپڑے گھنٹوں بعد بھی بالکل تر رہے۔",
+"prompt": "wet laundry hanging completely still and dripping on a sunny rooftop clothesline in Pakistan, medium shot",
+"fx": [
+"beat"
+]
+},
+{
+"when": "Hafta 1",
+"ur": "پہلے ہفتے گلیوں میں جنریٹر کا کالا دھواں جم کر دھند بن گیا۔",
+"prompt": "a thick grey exhaust cloud frozen in mid air inside a narrow residential lane with small houses and a quiet generator on the side",
+"fx": [
+"boom",
+"dust"
+]
+},
+{
+"when": "",
+"ur": "گاڑیوں کے زہریلے دھوئیں نے شہر کی سڑکوں کو ڈھانپ لیا۔",
+"prompt": "heavy dark smog hanging motionless over a quiet city road with parked rickshaws and vintage cars at sunset",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Mahina 1",
+"ur": "پہلے مہینے درختوں کا ایک بھی پتا ہلنا بالکل بند ہو گیا۔",
+"prompt": "close up of crisp green leaves on a banyan tree perfectly still and frozen like a statue in daylight",
+"fx": [
+"boom"
+]
+},
+{
+"when": "",
+"ur": "کھیتوں میں فصلوں کی گرد افشانی رکنے سے اناج کی پیداوار گر گئی۔",
+"prompt": "a yellow wheat field under a blazing sun with completely straight motionless stalks, farmer standing disappointed",
+"fx": [
+"dust"
+]
+},
+{
+"when": "Mahina 3",
+"ur": "تیسرے مہینے کراچی کا ساحل ساکت ہوا اور سمندری ہوا غائب ہو گئی۔",
+"prompt": "Karachi beach with completely flat glass-like ocean water, wooden fishing boats standing still near the shoreline",
+"fx": [
+"boom",
+"light"
+]
+},
+{
+"when": "",
+"ur": "شہر کی تپش ہوا نہ ہونے کی وجہ سے گلیوں میں قید ہو کر رہ گئی۔",
+"prompt": "heat waves visibly shimmering in a stagnant silent bazaar in Punjab, shadows casting sharp edges on brick walls",
+"fx": [
+"fire"
+]
+},
+{
+"when": "Mahina 6",
+"ur": "چھٹے مہینے لوگوں نے گھروں کے باہر ہوا کے لیے بڑے پنکھے لگا لیے۔",
+"prompt": "a shopkeeper standing in front of large industrial pedestal fans placed outside a shop on a dusty sidewalk",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "ہر دکان اور بازار میں لوگوں نے اینٹی سموگ ماسک پہننا شروع کر دیے۔",
+"prompt": "Pakistani shoppers wearing protective face masks walking past market stalls filled with colorful spices",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "Mahina 9",
+"ur": "نویں مہینے کرکٹ سٹیڈیم کی ساکت ہوا میں ایک عجیب واقعہ پیش آیا۔",
+"prompt": "a full cricket stadium in Gaddafi Stadium under floodlights with a batsman ready at the crease, crisp focus",
+"fx": [
+"boom",
+"crowd"
+]
+},
+{
+"when": "",
+"ur": "ساکت ہوا کی وجہ سے گیند کا رخ نہ بدلا اور بیٹر نے بڑے چھکے لگا دیے۔",
+"prompt": "a cricket ball soaring high up into the stadium night sky towards the lights, crowd looking upwards in awe",
+"fx": [
+"beat"
+]
+},
+{
+"when": "",
+"ur": "بالر کی سوئنگ ختم ہو گئی اور کرکٹ کے تمام پرانے ریکارڈ ٹوٹ گئے۔",
+"prompt": "a bowler standing demoralized on a cricket pitch looking at a digital scoreboard showing massive historic scores",
+"fx": [
+"crowd"
+]
+},
+{
+"when": "1 Saal",
+"ur": "ایک سال بعد اچانک پہلا ہلکا سا جھونکا چھت پر لٹکے کپڑوں کو چھو گیا—",
+"prompt": "close up of a single colorful cloth hanging on a rope suddenly fluttering softly in a gentle breeze at dawn",
+"fx": [
+"boom",
+"wind"
+]
+},
+{
+"when": "",
+"ur": "ہم نے کبھی سوچا بھی نہ تھا کہ چلتی ہوا کتنی بڑی نعمت ہے۔",
+"prompt": "an elderly Pakistani man standing on a balcony looking up at swaying tree branches with a peaceful expression",
+"fx": [
+"light"
+]
+},
+{
+"when": "",
+"ur": "اگر ہوا ہمیشہ کے لیے رک جائے تو آپ سب سے پہلے کیا مس کریں گے؟",
+"prompt": "a cinematic view of clouds starting to move slowly across a dramatic blue evening sky over a city landscape",
+"fx": [
+"beat"
+]
+}
+],
+"by": "gemini"
+}
